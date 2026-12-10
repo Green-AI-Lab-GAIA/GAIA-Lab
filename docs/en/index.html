@@ -223,7 +223,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="styles.css?v=eccbe01b">
+<link rel="stylesheet" href="styles.css?v=1d4fc0cc">
 </head>
 
 <body class="nav-fixed home fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -1424,6 +1424,16 @@ window.Quarto = {
             }
           }
         }
+        // Endereço com a âncora de uma lâmina (#parceiro-...) chega com ela aberta
+        function abrirPeloEndereco() {
+          var id = decodeURIComponent((window.location.hash || "").replace("#", ""));
+          var alvo = id ? document.getElementById(id) : null;
+          if (!alvo || alvo.parentNode !== container) return;
+          ativarLamina(alvo);
+          setTimeout(function () { alvo.scrollIntoView({ block: "center" }); }, 80);
+        }
+        abrirPeloEndereco();
+        window.addEventListener("hashchange", abrirPeloEndereco);
         for (var j = 0; j < blades.length; j++) {
           (function (blade) {
             blade.addEventListener("mouseenter", function () {
@@ -1477,6 +1487,59 @@ window.Quarto = {
         }
       }, { rootMargin: "-20% 0px -70% 0px" });
       for (var pr = 0; pr < pares.length; pr++) espiao.observe(pares[pr][0]);
+    }
+
+    // Sumário lateral como seletor de vistas (Pesquisa): cada item mostra uma
+    // seção por vez. Uma âncora de dentro de uma vista, vinda do endereço ou de
+    // um link da página, abre a vista que a contém.
+    var sumarioVistas = document.querySelector(".side-toc[data-views]");
+    if (sumarioVistas) {
+      var vistasPagina = document.querySelectorAll(".page-view");
+      var abasVista = sumarioVistas.querySelectorAll(".side-toc-link[data-view]");
+      var vistaDe = function (id) {
+        var alvo = id ? document.getElementById(id) : null;
+        var vista = alvo ? alvo.closest(".page-view") : null;
+        return vista ? vista.getAttribute("data-view") : null;
+      };
+      var mostrarVista = function (nome, rolar) {
+        for (var v = 0; v < vistasPagina.length; v++) {
+          vistasPagina[v].hidden = vistasPagina[v].getAttribute("data-view") !== nome;
+        }
+        for (var a = 0; a < abasVista.length; a++) {
+          abasVista[a].classList.toggle("active", abasVista[a].getAttribute("data-view") === nome);
+        }
+        // mapas e gráficos medem a própria largura, que é zero enquanto a vista está oculta
+        window.dispatchEvent(new Event("resize"));
+        revelarVisiveis();
+        if (rolar) window.scrollTo({ top: 0, behavior: "auto" });
+      };
+      // âncora de um trecho dentro da vista (uma ficha de linha de pesquisa, por exemplo)
+      var rolarAteTrecho = function (id) {
+        var alvo = document.getElementById(id);
+        if (alvo && !alvo.classList.contains("page-view") && alvo.offsetHeight) alvo.scrollIntoView({ block: "start" });
+      };
+      document.addEventListener("click", function (evento) {
+        var link = evento.target.closest("a[href*='#']");
+        if (!link || link.host !== window.location.host || link.pathname !== window.location.pathname) return;
+        var id = decodeURIComponent(link.hash.replace("#", ""));
+        var nome = vistaDe(id);
+        if (!nome) return;
+        evento.preventDefault();
+        mostrarVista(nome, true);
+        rolarAteTrecho(id);
+        history.replaceState(null, "", "#" + id);
+      });
+      var idDoEndereco = function () {
+        return decodeURIComponent((window.location.hash || "").replace("#", ""));
+      };
+      mostrarVista(vistaDe(idDoEndereco()) || vistasPagina[0].getAttribute("data-view"), false);
+      rolarAteTrecho(idDoEndereco());
+      window.addEventListener("hashchange", function () {
+        var nome = vistaDe(idDoEndereco());
+        if (!nome) return;
+        mostrarVista(nome, true);
+        rolarAteTrecho(idDoEndereco());
+      });
     }
 
     var comparadores = document.querySelectorAll(".compare");

@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="icon" type="image/png" href="../icon/favicon-light.png">
 
 
-<link rel="stylesheet" href="../styles.css?v=eccbe01b">
+<link rel="stylesheet" href="../styles.css?v=1d4fc0cc">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -329,7 +329,8 @@ ul.task-list li input[type="checkbox"] {
 <div class="page-shell page-columns page-full">
 <div class="page-main">
 
-<div class="research-intro reveal">
+<div id="visao-geral" class="research-intro page-view reveal" data-view="visao-geral">
+  <span id="overview"></span>
   <div class="research-intro-prose">
     <p>The laboratory's research is organized around two complementary axes: <em class="mark">five application areas</em> (Agriculture, Forests, Climate, Cities, and Technical and institutional documents) and <em class="mark">eight methodological research lines</em> addressing challenges such as learning with limited labels, domain adaptation, uncertainty modeling, textual data, and networks of specialist models.</p>
     <p>Members of the group work across these two axes in three complementary ways: some researchers focus exclusively on developing foundational methodology; others develop the method and apply it directly within an application area; and in many cases, a methodological advance created by one researcher is adopted by a colleague and carried into the application areas and partnered projects.</p>
@@ -342,64 +343,64 @@ ul.task-list li input[type="checkbox"] {
     <a class="matrix-col" role="columnheader" data-c="clima" href="#climate">Climate</a>
     <a class="matrix-col" role="columnheader" data-c="cidades" href="#cities">Cities</a>
     <a class="matrix-col" role="columnheader" data-c="documentos" href="#documents">Documents</a>
-    <div class="matrix-group" role="rowheader">Building blocks</div>
-    <a class="matrix-row" role="rowheader" data-r="rotulagem" data-cols="agricultura cidades floresta" href="#lines">Learning with limited labels</a>
+    <div class="matrix-group" role="rowheader">Methodological components</div>
+    <a class="matrix-row" role="rowheader" data-r="rotulagem" data-cols="agricultura cidades floresta" href="#linha-rotulagem">Learning with limited labels</a>
     <span class="matrix-cell is-link" role="cell" data-r="rotulagem" data-c="agricultura"></span>
     <span class="matrix-cell is-link" role="cell" data-r="rotulagem" data-c="floresta"></span>
     <span class="matrix-cell" role="cell" data-r="rotulagem" data-c="clima"></span>
     <span class="matrix-cell is-link" role="cell" data-r="rotulagem" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="rotulagem" data-c="documentos"></span>
-    <a class="matrix-row" role="rowheader" data-r="dominio" data-cols="agricultura cidades floresta" href="#lines">Domain adaptation</a>
+    <a class="matrix-row" role="rowheader" data-r="dominio" data-cols="agricultura cidades floresta" href="#linha-dominio">Domain adaptation</a>
     <span class="matrix-cell is-link" role="cell" data-r="dominio" data-c="agricultura"></span>
     <span class="matrix-cell is-link" role="cell" data-r="dominio" data-c="floresta"></span>
     <span class="matrix-cell" role="cell" data-r="dominio" data-c="clima"></span>
     <span class="matrix-cell is-link" role="cell" data-r="dominio" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="dominio" data-c="documentos"></span>
-    <a class="matrix-row" role="rowheader" data-r="openset" data-cols="floresta" href="#lines">Open-set and OOD</a>
+    <a class="matrix-row" role="rowheader" data-r="openset" data-cols="floresta" href="#linha-openset">Open-set and OOD</a>
     <span class="matrix-cell" role="cell" data-r="openset" data-c="agricultura"></span>
     <span class="matrix-cell is-link" role="cell" data-r="openset" data-c="floresta"></span>
     <span class="matrix-cell" role="cell" data-r="openset" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="openset" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="openset" data-c="documentos"></span>
-    <a class="matrix-row" role="rowheader" data-r="incerteza" data-cols="agricultura" href="#lines">Uncertainty modeling</a>
+    <a class="matrix-row" role="rowheader" data-r="incerteza" data-cols="agricultura" href="#linha-incerteza">Uncertainty modeling</a>
     <span class="matrix-cell is-link" role="cell" data-r="incerteza" data-c="agricultura"></span>
     <span class="matrix-cell" role="cell" data-r="incerteza" data-c="floresta"></span>
     <span class="matrix-cell" role="cell" data-r="incerteza" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="incerteza" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="incerteza" data-c="documentos"></span>
-    <a class="matrix-row" role="rowheader" data-r="textual" data-cols="documentos floresta" href="#lines">Textual data modeling</a>
+    <a class="matrix-row" role="rowheader" data-r="textual" data-cols="documentos floresta" href="#linha-textual">Textual data modeling</a>
     <span class="matrix-cell" role="cell" data-r="textual" data-c="agricultura"></span>
     <span class="matrix-cell is-link" role="cell" data-r="textual" data-c="floresta"></span>
     <span class="matrix-cell" role="cell" data-r="textual" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="textual" data-c="cidades"></span>
     <span class="matrix-cell is-link" role="cell" data-r="textual" data-c="documentos"></span>
     <div class="matrix-group" role="rowheader">Substrate</div>
-    <a class="matrix-row" role="rowheader" data-r="redes" data-cols="clima" href="#lines">Networks of geolocated specialist models</a>
+    <a class="matrix-row" role="rowheader" data-r="redes" data-cols="clima" href="#linha-redes">Networks of geolocated specialist models</a>
     <span class="matrix-cell" role="cell" data-r="redes" data-c="agricultura"></span>
     <span class="matrix-cell" role="cell" data-r="redes" data-c="floresta"></span>
     <span class="matrix-cell is-link" role="cell" data-r="redes" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="redes" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="redes" data-c="documentos"></span>
     <div class="matrix-group" role="rowheader">Coupled systems</div>
-    <a class="matrix-row" role="rowheader" data-r="sistemas" data-cols="agricultura clima" href="#lines">Geospatial systems interaction</a>
+    <a class="matrix-row" role="rowheader" data-r="sistemas" data-cols="agricultura clima" href="#linha-sistemas">Geospatial systems interaction</a>
     <span class="matrix-cell is-link" role="cell" data-r="sistemas" data-c="agricultura"></span>
     <span class="matrix-cell" role="cell" data-r="sistemas" data-c="floresta"></span>
     <span class="matrix-cell is-link" role="cell" data-r="sistemas" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="sistemas" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="sistemas" data-c="documentos"></span>
-    <a class="matrix-row" role="rowheader" data-r="climatica" data-cols="clima" href="#lines">Climate modeling</a>
+    <a class="matrix-row" role="rowheader" data-r="climatica" data-cols="clima" href="#linha-climatica">Climate modeling</a>
     <span class="matrix-cell" role="cell" data-r="climatica" data-c="agricultura"></span>
     <span class="matrix-cell" role="cell" data-r="climatica" data-c="floresta"></span>
     <span class="matrix-cell is-link" role="cell" data-r="climatica" data-c="clima"></span>
     <span class="matrix-cell" role="cell" data-r="climatica" data-c="cidades"></span>
     <span class="matrix-cell" role="cell" data-r="climatica" data-c="documentos"></span>
-    <div class="matrix-group matrix-group-partners" role="rowheader">Partners</div>
-    <div class="matrix-row matrix-row-partners" role="rowheader">Institutions by area</div>
-    <div class="matrix-partners" role="cell" data-c="agricultura"><span>FGV Agro</span></div>
-    <div class="matrix-partners" role="cell" data-c="floresta"><span>FGVces</span><span>Coiab</span><span>FGV Agro</span></div>
-    <div class="matrix-partners" role="cell" data-c="clima"><span>FGV CERI</span><span>FGV Agro</span></div>
-    <div class="matrix-partners" role="cell" data-c="cidades"><em>—</em></div>
-    <div class="matrix-partners" role="cell" data-c="documentos"><span>FGV PMO</span><span>FGV Projetos</span></div>
+    <div class="matrix-group" role="rowheader">Institutional partners</div>
+    <div class="matrix-row" aria-hidden="true"></div>
+    <div class="matrix-partners" role="cell" data-c="agricultura"><a href="../about/#parceiro-fgv-agro">FGV Agro</a></div>
+    <div class="matrix-partners" role="cell" data-c="floresta"><a href="../about/#parceiro-fgvces">FGVces</a><a href="../about/#parceiro-coiab">COIAB</a><a href="../about/#parceiro-fgv-agro">FGV Agro</a></div>
+    <div class="matrix-partners" role="cell" data-c="clima"><a href="../about/#parceiro-fgv-ceri">FGV CERI</a><a href="../about/#parceiro-fgv-agro">FGV Agro</a></div>
+    <div class="matrix-partners" role="cell" data-c="cidades"></div>
+    <div class="matrix-partners" role="cell" data-c="documentos"><a href="../about/#parceiro-fgv-pmo">FGV PMO</a><a href="../about/#parceiro-fgv-projetos">FGV Projetos</a></div>
   </div>
 </div>
 <script>
@@ -419,6 +420,8 @@ ul.task-list li input[type="checkbox"] {
     m.addEventListener("mouseover", function (e) {
       var row = e.target.closest(".matrix-row[data-r]");
       var col = e.target.closest(".matrix-col[data-c]");
+      var par = e.target.closest(".matrix-partners a");
+      if (par) { col = m.querySelector('.matrix-col[data-c="' + par.parentNode.dataset.c + '"]'); }
       var cell = e.target.closest(".matrix-cell.is-link");
       if (cell) { row = m.querySelector('.matrix-row[data-r="' + cell.dataset.r + '"]'); }
       if (!row && !col) return;
@@ -437,9 +440,12 @@ ul.task-list li input[type="checkbox"] {
     m.addEventListener("mouseleave", limpar);
   })();
 </script>
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link view-nav-next" href="#agricultura"><span>Go to Agriculture</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </div>
 
-<section id="agricultura" class="rsec">
+<section id="agricultura" class="rsec page-view" data-view="agricultura" hidden="">
   <span id="agriculture"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">01</div>
@@ -456,7 +462,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="iviz-card cv-stage is-locked" data-cv-agro-viewer="" data-lang="en" data-base="data/agro">
       <div class="iviz-top">
         <div>
-          <h4 class="iviz-title anchored">Campo Verde (MT): plots, inferred crops and vegetation index series</h4>
+          <h4 class="iviz-title anchored">Campo Verde, in Mato Grosso</h4>
         </div>
         <div class="iviz-controls cv-main-controls">
           <button type="button" class="iviz-btn is-active" data-cv-colormode="gaia" aria-pressed="true">GAIA model (SAR + optical)</button>
@@ -606,7 +612,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="proj-prose">
       <p>The agriculture area is explored in the <em class="mark">Territorial AgroIntelligence</em> project, in partnership with <em class="mark">FGV Agro</em>, in which the laboratory builds territorial intelligence over large agricultural portfolios to answer what is planted, where it is and what behaves outside the pattern. Everything starts with drawing the units of analysis: the plots.</p>
       <p>The starting point is optical imagery. For each municipality of interest, the pipeline gathers the season's <em class="mark">Sentinel-2</em> scenes (10 m), <span class="story-blank">[how scenes are selected and combined: period, cloud criterion]</span>, and a segmentation model traces the outlines of the subareas that behave as one management unit: same crop, same calendar and same spectral response. The result is one polygon per plot, with area, municipality and an identifier that allows following it from one season to the next.</p>
-      <p>The in-house dataset adds up to <em class="mark">359,596 plots</em> across <em class="mark">897 municipalities in five states</em> (Bahia, Maranhão, Mato Grosso, Paraná and Tocantins), regenerated every season from 2020 to 2025. The outlines were validated <span class="story-blank">[how: against hand-drawn plots, field data, metric used]</span>, with <span class="story-blank">[validation result]</span>. Processing a whole municipality takes <span class="story-blank">[time and infrastructure]</span>.</p>
+      <p>Monitoring currently covers <em class="mark">six states</em>, Bahia, Maranhão, Mato Grosso, Paraná, Rio Grande do Sul and Tocantins. The in-house dataset adds up to <em class="mark">357 thousand plots per year on average</em> across <em class="mark">1,392 municipalities</em>, regenerated every season from 2020 to 2026. For 2027, the plan is to cover all Brazilian states. The outlines were validated <span class="story-blank">[how: against hand-drawn plots, field data, metric used]</span>, with <span class="story-blank">[validation result]</span>. Processing a whole municipality takes <span class="story-blank">[time and infrastructure]</span>.</p>
     </div>
     <div data-cv-caption-text="" hidden="">Outlines of the 2,132 Campo Verde (MT) plots in the 2021 season (223.5 thousand ha), over the cloudless Sentinel-2 mosaic of the same year. Hover a plot to see its area.</div>
   </section>
@@ -706,9 +712,13 @@ ul.task-list li input[type="checkbox"] {
   <div class="cv-story-slot" data-cv-stage-slot=""></div>
   </div>
 
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#visao-geral"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Overview</span></a>
+  <a class="back-link view-nav-next" href="#floresta"><span>Go to Forests</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </section>
 
-<section id="floresta" class="rsec">
+<section id="floresta" class="rsec page-view" data-view="floresta" hidden="">
   <span id="forests"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">02</div>
@@ -860,15 +870,15 @@ ul.task-list li input[type="checkbox"] {
       <h3 class="anchored">Stage 3: Automated territorial report generation and narrative autonomy</h3>
     </div>
     <div class="proj-prose">
-      <p>The forest area is also explored in our project with <em class="mark">FGVces</em> (Center for Sustainability Studies at FGV) and <em class="mark">Coiab</em> (Coordination of Indigenous Organizations of the Brazilian Amazon), in which we built a <em class="mark">tool for automated generation and editing of territorial reports</em> from two inputs: official public datasets and explicit narrative structures. The system tracks the status and risks of deforestation, fire, mining, and climate change across the scales of Brazil, states, and Indigenous Lands, producing outputs as PDF reports, media clippings, or observatory pages. It is the only project in the laboratory where a technical counterpart from the partner organization works directly alongside our researchers on geospatial platform integration.</p>
+      <p>The forest area is also explored in our project with <em class="mark">FGVces</em> (Center for Sustainability Studies at FGV) and <em class="mark">COIAB</em> (Coordination of Indigenous Organizations of the Brazilian Amazon), in which we built a <em class="mark">tool for automated generation and editing of territorial reports</em> from two inputs: official public datasets and explicit narrative structures. The system tracks the status and risks of deforestation, fire, mining, and climate change across the scales of Brazil, states, and Indigenous Lands, producing outputs as PDF reports, media clippings, or observatory pages. It is the only project in the laboratory where a technical counterpart from the partner organization works directly alongside our researchers on geospatial platform integration.</p>
       <p><em class="mark">Narrative depends on the audience:</em> the same public data, the same territory, and the same facts require different story structures depending on the reader. A press release must be direct and synthetic; a technical report must expose methodology and uncertainty margins; a formal submission to the Public Prosecutor's Office (Ministério Público) must back every paragraph with traceable evidence linked to the primary source.</p>
-      <p><em class="mark">What gives the product meaning is control over who writes the story:</em> reports on Indigenous territories have historically been written by third parties. A tool that organizes public data into an explicit, editable narrative structure <em class="mark">transfers authorship</em>: Coiab operates the editing tool, decides the narrative, and signs the document about its own territory, supported by training and technology transfer carried out by the project.</p>
+      <p><em class="mark">What gives the product meaning is control over who writes the story:</em> reports on Indigenous territories have historically been written by third parties. A tool that organizes public data into an explicit, editable narrative structure <em class="mark">transfers authorship</em>: COIAB operates the editing tool, decides the narrative, and signs the document about its own territory, supported by training and technology transfer carried out by the project.</p>
     </div>
 
     <div class="iviz-card reveal" data-tab-group="">
       <div class="iviz-top">
         <div>
-          <h4 class="iviz-title anchored">One set of indicators, three report structures (FGVces and Coiab)</h4>
+          <h4 class="iviz-title anchored">One set of indicators, three report structures (FGVces and COIAB)</h4>
         </div>
         <div class="iviz-controls" role="tablist">
           <button type="button" class="iviz-btn is-active" data-tab-target="aud-midia" role="tab" aria-selected="true">For press and clipping</button>
@@ -911,7 +921,7 @@ ul.task-list li input[type="checkbox"] {
               <p class="coiab-doc-body">Prioritizes rapid reading of the period's facts: highlights recent variations in deforestation and fire within the selected Indigenous Land or state, contextualizes territorial pressure in accessible language, and prepares visual cutouts ready for press bulletins and observatory pages.</p>
               <div class="coiab-doc-meta">
                 <span>Output: Clipping and outreach bulletin</span>
-                <span>Authorship and final editing: Coiab</span>
+                <span>Authorship and final editing: COIAB</span>
               </div>
             </div>
 
@@ -921,7 +931,7 @@ ul.task-list li input[type="checkbox"] {
               <p class="coiab-doc-body">Presents the full evolution of deforestation, fire, mining, and climate time series, detailing the consulted public databases, spatial aggregation criteria (Brazil, state, or Indigenous Land), and methodological notes required for technical monitoring.</p>
               <div class="coiab-doc-meta">
                 <span>Output: Analytical PDF report and observatory</span>
-                <span>Authorship and final editing: Coiab</span>
+                <span>Authorship and final editing: COIAB</span>
               </div>
             </div>
 
@@ -931,7 +941,7 @@ ul.task-list li input[type="checkbox"] {
               <p class="coiab-doc-body">Organizes documented territorial facts with direct, verifiable references to the official public source of each data point (deforestation alerts, fire records, and mining indicators), ensuring every statement in the document is auditable at its origin.</p>
               <div class="coiab-doc-meta">
                 <span>Output: Evidentiary dossier with cited primary sources</span>
-                <span>Authorship and final editing: Coiab</span>
+                <span>Authorship and final editing: COIAB</span>
               </div>
             </div>
           </div>
@@ -940,9 +950,13 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#agricultura"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Agriculture</span></a>
+  <a class="back-link view-nav-next" href="#clima"><span>Go to Climate</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </section>
 
-<section id="clima" class="rsec">
+<section id="clima" class="rsec page-view" data-view="clima" hidden="">
   <span id="climate"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">03</div>
@@ -1064,9 +1078,13 @@ ul.task-list li input[type="checkbox"] {
       <p><em class="mark">Deliverables:</em> <a href="../publications/articles/deep-clustering-for-climate-analyzing-teleconnections/deep-clustering-for-climate-analyzing-teleconnections.html">arXiv preprint</a> (2026), <a href="../publications/theses/agrupamento-espacial-de-clima-por-meio-de-aprendizado/agrupamento-espacial-de-clima-por-meio-de-aprendizado.html">master's dissertation</a> (2026), <a href="../publications/theses/agrupamento-de-dados-meteorologicos-por-meio-de-aprendizado/agrupamento-de-dados-meteorologicos-por-meio-de-aprendizado.html">undergraduate thesis</a> (2023) and <a href="https://github.com/Green-AI-Lab-GAIA/climate-clustering-for-ENSO-teleconnections">open code</a>.</p>
     </div>
   </div>
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#floresta"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Forests</span></a>
+  <a class="back-link view-nav-next" href="#cidades"><span>Go to Cities</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </section>
 
-<section id="cidades" class="rsec">
+<section id="cidades" class="rsec page-view" data-view="cidades" hidden="">
   <span id="cities"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">04</div>
@@ -1086,9 +1104,13 @@ ul.task-list li input[type="checkbox"] {
     </div>
 
   </div>
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#clima"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Climate</span></a>
+  <a class="back-link view-nav-next" href="#documentos"><span>Go to Documents</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </section>
 
-<section id="documentos" class="rsec">
+<section id="documentos" class="rsec page-view" data-view="documentos" hidden="">
   <span id="documents"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">05</div>
@@ -1119,9 +1141,13 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#cidades"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Cities</span></a>
+  <a class="back-link view-nav-next" href="#linhas"><span>Go to Research lines</span><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</nav>
 </section>
 
-<section id="linhas" class="rsec">
+<section id="linhas" class="rsec page-view" data-view="linhas" hidden="">
   <span id="lines"></span>
   <div class="rsec-head reveal">
     <div class="rsec-num">06</div>
@@ -1132,78 +1158,237 @@ ul.task-list li input[type="checkbox"] {
 
   <p class="rsec-lead reveal">Methodological research is described by line rather than application area: uncertainty, domain adaptation, and model architecture are methods, and methods cut across domains instead of belonging to a single sector. The lines form layers that feed into one another.</p>
 
-  <div class="layers-stack reveal">
-    <div class="layer-card">
-      <div class="layer-card-head">
-        <h3 class="layer-card-title anchored">Layer 1 · Methodological components</h3>
+  <div class="layer-map reveal">
+    <div class="layer-map-row">
+      <div class="layer-map-name"><b>1</b>Methodological components</div>
+      <div class="layer-map-body">
         <span class="layer-card-sub">Each line develops a core method in depth</span>
-      </div>
-      <div class="lines-grid">
-        <div class="line-item">
-          <h4 class="anchored">Learning with limited labels</h4>
-          <p>Environmental data almost never comes labeled, and when it does, it arrives only in the aggregate, biased, or for a few samples. This line trades manual annotation for structure: known regional proportions, similarity across samples, and the shape of the vegetation vigor curve.</p>
-        </div>
-        <div class="line-item">
-          <h4 class="anchored">Domain adaptation</h4>
-          <p>Making a model trained in one context work in another: another region, another sensor, or another year.</p>
-        </div>
-        <div class="line-item">
-          <h4 class="anchored">Open-set and OOD</h4>
-          <p>Recognizing what the model has never seen, instead of forcing it to classify everything among known options.</p>
-        </div>
-        <div class="line-item">
-          <h4 class="anchored">Uncertainty modeling</h4>
-          <p>Quantifying and calibrating how much the model does not know across classification, segmentation, and regression.</p>
-        </div>
-        <div class="line-item">
-          <h4 class="anchored">Textual data modeling</h4>
-          <p>Making language models operate on technical documents with traceable evidence and under confidentiality constraints: every claim points to the passage that supports it, and the corpus never leaves the environment.</p>
+        <div class="layer-map-lines">
+          <a href="#linha-rotulagem">Learning with limited labels</a>
+          <a href="#linha-dominio">Domain adaptation</a>
+          <a href="#linha-openset">Open-set and OOD</a>
+          <a href="#linha-incerteza">Uncertainty modeling</a>
+          <a href="#linha-textual">Textual data modeling</a>
         </div>
       </div>
     </div>
-    <div class="layer-card">
-      <div class="layer-card-head">
-        <h3 class="layer-card-title anchored">Layer 2 · Substrate</h3>
+    <div class="layer-map-row">
+      <div class="layer-map-name"><b>2</b>Substrate</div>
+      <div class="layer-map-body">
         <span class="layer-card-sub">Combines the methodological components into an operable apparatus</span>
-      </div>
-      <div class="lines-grid">
-        <div class="line-item">
-          <h4 class="anchored">Networks of geolocated specialist models</h4>
-          <p>A network of context-specialized models that routes, weights, and generates specialists on demand, using foundation models as a shared reference space.</p>
+        <div class="layer-map-lines">
+          <a href="#linha-redes">Networks of geolocated specialist models</a>
         </div>
       </div>
     </div>
-    <div class="layer-card">
-      <div class="layer-card-head">
-        <h3 class="layer-card-title anchored">Layer 3 · Coupled systems science</h3>
+    <div class="layer-map-row">
+      <div class="layer-map-name"><b>3</b>Coupled systems science</div>
+      <div class="layer-map-body">
         <span class="layer-card-sub">The founding vocation enabled by the model substrate</span>
-      </div>
-      <div class="lines-grid">
-        <div class="line-item">
-          <h4 class="anchored">Geospatial systems interaction</h4>
-          <p>Measuring how climate, forests, and agriculture influence one another in chains, and how the strength of each link varies by biome.</p>
+        <div class="layer-map-lines">
+          <a href="#linha-sistemas">Geospatial systems interaction</a>
+          <a href="#linha-climatica">Climate modeling</a>
         </div>
-        <div class="line-item">
-          <h4 class="anchored">Climate modeling (spans layers 1 and 3)</h4>
-          <p>Extreme events, teleconnections, and climate regimes treated as modeling objects in their own right.</p>
+      </div>
+    </div>
+    <div class="layer-map-row">
+      <div class="layer-map-name"><b>4</b>Landing</div>
+      <div class="layer-map-body">
+        <span class="layer-card-sub">The projects, where method becomes delivery</span>
+        <div class="layer-map-lines">
+          <a href="#agricultura">Agriculture</a>
+          <a href="#floresta">Forests</a>
+          <a href="#clima">Climate</a>
+          <a href="#cidades">Cities</a>
+          <a href="#documentos">Documents</a>
         </div>
       </div>
     </div>
   </div>
+
+  <article id="linha-rotulagem" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 1 · Methodological component</span>
+      <h3 class="anchored">Learning with limited labels</h3>
+      <p class="lf-concept">Environmental data almost never comes labeled, and when it does, it arrives only in the aggregate, biased, or for a few samples. This line trades manual annotation for structure: known regional proportions, similarity across samples, and the shape of the vegetation vigor curve.</p>
+      <ul class="lf-cases">
+        <li><strong>Aggregate labels.</strong> Soybean yield is only measured per municipality. The model is trained with that figure as its label and then applied to Sentinel-2 pixels, which produces yield maps within the municipality and estimates per plot.</li>
+        <li><strong>Few samples.</strong> In tropical forest, many species have only a few field-validated crowns. SAM delineates the crowns in the drone survey, SwAV learns representations of them without labels, and FixMatch propagates the annotated species. <a href="../publications/articles/reliable-tree-recruitment-from-scarce-annotations-for/reliable-tree-recruitment-from-scarce-annotations-for.html">Iterative recruitment</a> expands the inventory with at most five new crowns per species in each round.</li>
+        <li><strong>Biased labels.</strong> Official forest degradation alerts record what the interpreter was able to see: events above the minimum area and free of cloud on the image date. The line investigates the use of these alerts as positive and selective labels, to estimate the degradation left out of the record as well.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#agricultura">Agriculture</a>, <a href="#floresta">Forests</a> and <a href="#cidades">Cities</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 204" role="img" aria-label="Three forms of scarce labels: aggregate, few samples and biased"><text class="g-th" x="12" y="20">Aggregate</text><text class="g-th" x="165" y="20">Few samples</text><text class="g-th" x="322" y="20">Biased</text><rect class="lf-est k1" x="12" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="48" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="66" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="84" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="102" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="120" y="34" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="48" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="66" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="84" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="102" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="120" y="52" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="48" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="66" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="84" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="102" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="120" y="70" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="48" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="66" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="84" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="102" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k2" x="120" y="88" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="48" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="66" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="84" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="102" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="120" y="106" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="30" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="48" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="66" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="84" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="102" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="120" y="124" width="15" height="15" rx="2"></rect><rect class="lf-est k1" x="12" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="30" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="48" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="66" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="84" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="102" y="142" width="15" height="15" rx="2"></rect><rect class="lf-est k3" x="120" y="142" width="15" height="15" rx="2"></rect><rect class="g-a1" x="12" y="172" width="74" height="9"></rect><rect class="g-a2" x="86" y="172" width="38" height="9"></rect><rect class="g-a3" x="124" y="172" width="12" height="9"></rect><text class="g-t" x="12" y="196">proportion per municipality</text><circle class="lf-est k1" cx="172" cy="41" r="8"></circle><circle class="lf-est k1" cx="188" cy="40" r="6"></circle><circle class="lf-est k1" cx="208" cy="44" r="6"></circle><circle class="lf-est k1" cx="228" cy="41" r="6"></circle><circle class="lf-est k1" cx="242" cy="43" r="8"></circle><circle class="lf-est k2" cx="260" cy="41" r="6"></circle><circle class="lf-est k2" cx="282" cy="43" r="6"></circle><circle class="lf-est k1" cx="174" cy="58" r="7"></circle><circle class="g-a1" cx="192" cy="58" r="8"></circle><circle class="lf-est k1" cx="206" cy="59" r="6"></circle><circle class="lf-est k1" cx="228" cy="59" r="7"></circle><circle class="lf-est k2" cx="245" cy="59" r="6"></circle><circle class="lf-est k2" cx="264" cy="60" r="7"></circle><circle class="lf-est k2" cx="278" cy="62" r="7"></circle><circle class="lf-est k1" cx="172" cy="76" r="6"></circle><circle class="lf-est k1" cx="192" cy="76" r="7"></circle><circle class="lf-est k1" cx="209" cy="80" r="8"></circle><circle class="lf-est k3" cx="226" cy="79" r="8"></circle><circle class="lf-est k2" cx="244" cy="78" r="7"></circle><circle class="g-a1" cx="261" cy="77" r="6"></circle><circle class="lf-est k2" cx="282" cy="78" r="8"></circle><circle class="lf-est k1" cx="172" cy="97" r="7"></circle><circle class="lf-est k1" cx="192" cy="94" r="6"></circle><circle class="lf-est k3" cx="210" cy="97" r="7"></circle><circle class="lf-est k3" cx="226" cy="95" r="8"></circle><circle class="lf-est k2" cx="245" cy="94" r="6"></circle><circle class="lf-est k2" cx="264" cy="98" r="7"></circle><circle class="lf-est k2" cx="280" cy="96" r="8"></circle><circle class="lf-est k1" cx="174" cy="115" r="6"></circle><circle class="lf-est k3" cx="188" cy="114" r="8"></circle><circle class="lf-est k3" cx="206" cy="112" r="7"></circle><circle class="lf-est k3" cx="228" cy="115" r="7"></circle><circle class="g-a1" cx="245" cy="114" r="6"></circle><circle class="lf-est k2" cx="263" cy="114" r="7"></circle><circle class="lf-est k2" cx="282" cy="112" r="8"></circle><circle class="lf-est k3" cx="170" cy="131" r="7"></circle><circle class="lf-est k3" cx="189" cy="131" r="8"></circle><circle class="g-a1" cx="209" cy="133" r="6"></circle><circle class="lf-est k3" cx="225" cy="133" r="8"></circle><circle class="lf-est k2" cx="246" cy="132" r="7"></circle><circle class="lf-est k2" cx="263" cy="134" r="7"></circle><circle class="lf-est k2" cx="281" cy="132" r="8"></circle><circle class="lf-est k3" cx="171" cy="149" r="6"></circle><circle class="lf-est k3" cx="189" cy="149" r="7"></circle><circle class="lf-est k3" cx="207" cy="148" r="8"></circle><circle class="lf-est k3" cx="228" cy="149" r="7"></circle><circle class="lf-est k2" cx="244" cy="148" r="7"></circle><circle class="lf-est k2" cx="263" cy="152" r="7"></circle><circle class="lf-est k2" cx="282" cy="152" r="7"></circle><text class="g-t" x="165" y="196">4 annotated crowns</text><rect class="g-a1" x="326" y="40" width="46" height="34" rx="6"></rect><rect class="g-a1" x="392" y="92" width="44" height="40" rx="6"></rect><rect class="g-a1" x="330" y="112" width="38" height="30" rx="6"></rect><rect class="lf-est k2 g-dash" x="388" y="44" width="14" height="12" rx="3"></rect><rect class="lf-est k2 g-dash" x="416" y="62" width="12" height="10" rx="3"></rect><rect class="lf-est k2 g-dash" x="334" y="86" width="12" height="12" rx="3"></rect><rect class="lf-est k2 g-dash" x="362" y="98" width="10" height="10" rx="3"></rect><rect class="lf-est k2 g-dash" x="420" y="142" width="14" height="10" rx="3"></rect><rect class="lf-est k2 g-dash" x="346" y="150" width="16" height="10" rx="3"></rect><rect class="lf-est k2 g-dash" x="384" y="146" width="10" height="12" rx="3"></rect><rect class="lf-est k2 g-dash" x="432" y="40" width="10" height="12" rx="3"></rect><text class="g-t" x="322" y="196">only the visible is recorded</text></svg>
+      <figcaption>Three forms of scarce labels. The solid tone is what comes annotated; the light tone is what the model comes to estimate.</figcaption>
+    </figure>
+    <figure class="lf-photo figure">
+      <a href="../publications/articles/mapeamento-da-diversidade-floristica-a-partir-de-imagens-de/mapeamento-da-diversidade-floristica-a-partir-de-imagens-de.html"><img src="../publications/articles/mapeamento-da-diversidade-floristica-a-partir-de-imagens-de/figura1.png" alt="Drone image crop, SAM segmentation and two filtering steps of the crown masks" width="1652" height="435" loading="lazy" class="figure-img"></a>
+      <figcaption>Crown delineation by SAM and two-step mask filtering, before the species labels are propagated.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-dominio" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 1 · Methodological component</span>
+      <h3 class="anchored">Domain adaptation</h3>
+      <p class="lf-concept">Making a model trained in one context work in another: another region, another sensor, or another year.</p>
+      <ul class="lf-cases">
+        <li><strong>Another sensor.</strong> Crop classification runs on Sentinel-1 radar series. In Paraná, the failure of Sentinel-1B interrupted that coverage from 2022 to 2024, and the same procedure moved to ALOS-2 PALSAR-2, with a different band and resolution. The 2021 season was processed with both sensors and serves as comparison.</li>
+        <li><strong>Another urban context.</strong> In cities, representations learned from CBERS-4A images are transferred between distinct urban contexts, together with super-resolution in the embedding space.</li>
+        <li><strong>Another site.</strong> In crown-level species identification, training and test sets are split by site and by acquisition, because a change of site or sensor alters the appearance of the same species.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#agricultura">Agriculture</a>, <a href="#floresta">Forests</a> and <a href="#cidades">Cities</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 236" role="img" aria-label="Radar sensor used in crop classification by state and season, from 2020 to 2025"><defs><pattern id="lf-hachura" width="6" height="6" patternunits="userSpaceOnUse" patterntransform="rotate(45)"><rect class="g-a3" width="6" height="6"></rect><line class="g-hatch-l" x1="0" y1="0" x2="0" y2="6"></line></pattern></defs><text class="g-t" x="92" y="22" text-anchor="middle">2020</text><text class="g-t" x="154" y="22" text-anchor="middle">2021</text><text class="g-t" x="216" y="22" text-anchor="middle">2022</text><text class="g-t" x="278" y="22" text-anchor="middle">2023</text><text class="g-t" x="340" y="22" text-anchor="middle">2024</text><text class="g-t" x="402" y="22" text-anchor="middle">2025</text><text class="g-th" x="14" y="52">BA</text><rect class="g-a1" x="64" y="34" width="56" height="26" rx="4"></rect><rect class="g-a1" x="126" y="34" width="56" height="26" rx="4"></rect><rect class="g-a1" x="188" y="34" width="56" height="26" rx="4"></rect><rect class="g-a1" x="250" y="34" width="56" height="26" rx="4"></rect><rect class="g-a1" x="312" y="34" width="56" height="26" rx="4"></rect><rect class="g-a1" x="374" y="34" width="56" height="26" rx="4"></rect><text class="g-th" x="14" y="86">MA</text><rect class="g-a1" x="64" y="68" width="56" height="26" rx="4"></rect><rect class="g-a1" x="126" y="68" width="56" height="26" rx="4"></rect><rect class="g-a1" x="188" y="68" width="56" height="26" rx="4"></rect><rect class="g-a1" x="250" y="68" width="56" height="26" rx="4"></rect><rect class="g-a1" x="312" y="68" width="56" height="26" rx="4"></rect><rect class="g-a1" x="374" y="68" width="56" height="26" rx="4"></rect><text class="g-th" x="14" y="120">TO</text><rect class="g-a1" x="64" y="102" width="56" height="26" rx="4"></rect><rect class="g-a1" x="126" y="102" width="56" height="26" rx="4"></rect><rect class="g-a1" x="188" y="102" width="56" height="26" rx="4"></rect><rect class="g-a1" x="250" y="102" width="56" height="26" rx="4"></rect><rect class="g-a1" x="312" y="102" width="56" height="26" rx="4"></rect><rect class="g-a1" x="374" y="102" width="56" height="26" rx="4"></rect><text class="g-th" x="14" y="154">MT</text><rect class="g-a1" x="64" y="136" width="56" height="26" rx="4"></rect><rect class="g-a1" x="126" y="136" width="56" height="26" rx="4"></rect><rect class="g-a1" x="188" y="136" width="56" height="26" rx="4"></rect><rect class="g-a1" x="250" y="136" width="56" height="26" rx="4"></rect><rect class="g-a1" x="312" y="136" width="56" height="26" rx="4"></rect><rect class="g-a1" x="374" y="136" width="40" height="26" rx="4"></rect><rect class="g-hatch" x="416" y="136" width="14" height="26" rx="4"></rect><text class="g-th" x="14" y="188">PR</text><rect class="g-a1" x="64" y="170" width="56" height="26" rx="4"></rect><rect class="g-a1" x="126" y="170" width="27" height="26" rx="4"></rect><rect class="g-hatch" x="155" y="170" width="27" height="26" rx="4"></rect><rect class="g-hatch" x="188" y="170" width="56" height="26" rx="4"></rect><rect class="g-hatch" x="250" y="170" width="56" height="26" rx="4"></rect><rect class="g-hatch" x="312" y="170" width="56" height="26" rx="4"></rect><rect class="g-hatch" x="374" y="170" width="56" height="26" rx="4"></rect><rect class="g-a1" x="64" y="214" width="18" height="12" rx="3"></rect><text class="g-t" x="88" y="224">Sentinel-1, C band, 10 m</text><rect class="g-hatch" x="252" y="214" width="18" height="12" rx="3"></rect><text class="g-t" x="276" y="224">ALOS-2 PALSAR-2, L band, 25 m</text></svg>
+      <figcaption>Radar sensor used in crop classification, by state and season.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-openset" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 1 · Methodological component</span>
+      <h3 class="anchored">Open-set and OOD</h3>
+      <p class="lf-concept">Recognizing what the model has never seen, instead of forcing it to classify everything among known options. The line separates two cases: the new class within the same domain, close to the known ones, and the sample that comes from another domain.</p>
+      <ul class="lf-cases">
+        <li><strong>Representation and score.</strong> On self-supervised models trained on remote sensing, the line measures how the geometry of the representation space and the choice of score change detection in each of the two cases.</li>
+        <li><strong>Species outside the catalog.</strong> With few crowns identified in the field, crowns of species absent from training form groups that go to the botanist as candidates, not as automatically named species.</li>
+        <li><strong>Selective logging.</strong> Each forest block is compared with its own history, which separates recent canopy loss from stable forest that merely has a different spectral signature.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#floresta">Forests</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 240" role="img" aria-label="Sketch of the representation space with known classes, a neighboring new class and samples from another domain"><path class="g-fronteira" d="M40 70 C 60 18, 190 8, 250 48 C 300 82, 292 170, 232 198 C 160 232, 60 214, 38 150 C 28 120, 30 96, 40 70 Z"></path><circle class="g-a1" cx="81.6" cy="82.5" r="3.4"></circle><circle class="g-a1" cx="114.9" cy="71.8" r="3.4"></circle><circle class="g-a1" cx="80.1" cy="77.2" r="3.4"></circle><circle class="g-a1" cx="107.2" cy="91.2" r="3.4"></circle><circle class="g-a1" cx="81.8" cy="62.5" r="3.4"></circle><circle class="g-a1" cx="110.6" cy="83.7" r="3.4"></circle><circle class="g-a1" cx="123.0" cy="89.8" r="3.4"></circle><circle class="g-a1" cx="98.5" cy="74.7" r="3.4"></circle><circle class="g-a1" cx="138.6" cy="74.5" r="3.4"></circle><circle class="g-a1" cx="88.2" cy="64.3" r="3.4"></circle><circle class="g-a1" cx="101.4" cy="79.7" r="3.4"></circle><circle class="g-a1" cx="94.8" cy="77.3" r="3.4"></circle><circle class="g-a1" cx="104.1" cy="86.3" r="3.4"></circle><circle class="g-a1" cx="116.5" cy="80.5" r="3.4"></circle><circle class="g-a1" cx="73.2" cy="86.4" r="3.4"></circle><circle class="g-a1" cx="78.7" cy="75.9" r="3.4"></circle><circle class="g-a1" cx="77.9" cy="78.0" r="3.4"></circle><circle class="g-a1" cx="88.3" cy="80.6" r="3.4"></circle><circle class="g-a1" cx="149.5" cy="77.4" r="3.4"></circle><circle class="g-a1" cx="112.6" cy="62.1" r="3.4"></circle><circle class="g-a1" cx="95.7" cy="85.9" r="3.4"></circle><circle class="g-a1" cx="98.6" cy="82.4" r="3.4"></circle><circle class="g-a2" cx="206.5" cy="79.9" r="3.4"></circle><circle class="g-a2" cx="213.5" cy="82.3" r="3.4"></circle><circle class="g-a2" cx="233.1" cy="85.9" r="3.4"></circle><circle class="g-a2" cx="215.3" cy="92.0" r="3.4"></circle><circle class="g-a2" cx="219.3" cy="84.8" r="3.4"></circle><circle class="g-a2" cx="220.0" cy="90.5" r="3.4"></circle><circle class="g-a2" cx="223.9" cy="99.5" r="3.4"></circle><circle class="g-a2" cx="207.1" cy="82.6" r="3.4"></circle><circle class="g-a2" cx="216.5" cy="97.6" r="3.4"></circle><circle class="g-a2" cx="229.6" cy="87.5" r="3.4"></circle><circle class="g-a2" cx="213.3" cy="98.1" r="3.4"></circle><circle class="g-a2" cx="209.2" cy="94.5" r="3.4"></circle><circle class="g-a2" cx="207.7" cy="84.8" r="3.4"></circle><circle class="g-a2" cx="189.8" cy="87.2" r="3.4"></circle><circle class="g-a2" cx="213.9" cy="110.1" r="3.4"></circle><circle class="g-a2" cx="219.7" cy="104.6" r="3.4"></circle><circle class="g-a2" cx="216.7" cy="100.4" r="3.4"></circle><circle class="g-a2" cx="207.8" cy="101.3" r="3.4"></circle><circle class="g-a2" cx="231.6" cy="88.1" r="3.4"></circle><circle class="g-a2" cx="194.6" cy="115.5" r="3.4"></circle><circle class="g-a2" cx="208.7" cy="103.7" r="3.4"></circle><circle class="g-a2" cx="218.1" cy="78.4" r="3.4"></circle><circle class="g-a3s" cx="156.5" cy="181.3" r="3.4"></circle><circle class="g-a3s" cx="122.7" cy="169.0" r="3.4"></circle><circle class="g-a3s" cx="121.9" cy="149.4" r="3.4"></circle><circle class="g-a3s" cx="118.3" cy="164.5" r="3.4"></circle><circle class="g-a3s" cx="136.7" cy="168.5" r="3.4"></circle><circle class="g-a3s" cx="120.9" cy="176.3" r="3.4"></circle><circle class="g-a3s" cx="108.6" cy="169.5" r="3.4"></circle><circle class="g-a3s" cx="136.7" cy="156.5" r="3.4"></circle><circle class="g-a3s" cx="93.1" cy="149.1" r="3.4"></circle><circle class="g-a3s" cx="123.6" cy="166.3" r="3.4"></circle><circle class="g-a3s" cx="143.2" cy="147.9" r="3.4"></circle><circle class="g-a3s" cx="120.0" cy="167.8" r="3.4"></circle><circle class="g-a3s" cx="117.6" cy="131.6" r="3.4"></circle><circle class="g-a3s" cx="132.1" cy="187.7" r="3.4"></circle><circle class="g-a3s" cx="135.1" cy="149.0" r="3.4"></circle><circle class="g-a3s" cx="113.8" cy="162.7" r="3.4"></circle><circle class="g-a3s" cx="157.3" cy="167.4" r="3.4"></circle><circle class="g-a3s" cx="121.7" cy="178.7" r="3.4"></circle><circle class="g-a3s" cx="118.8" cy="182.3" r="3.4"></circle><circle class="g-a3s" cx="109.7" cy="154.3" r="3.4"></circle><circle class="g-a3s" cx="130.8" cy="177.1" r="3.4"></circle><circle class="g-a3s" cx="129.8" cy="163.6" r="3.4"></circle><circle class="g-novo" cx="245.6" cy="172.9" r="3.4"></circle><circle class="g-novo" cx="256.5" cy="174.2" r="3.4"></circle><circle class="g-novo" cx="267.3" cy="175.6" r="3.4"></circle><circle class="g-novo" cx="269.1" cy="178.6" r="3.4"></circle><circle class="g-novo" cx="259.0" cy="178.9" r="3.4"></circle><circle class="g-novo" cx="265.9" cy="184.2" r="3.4"></circle><circle class="g-novo" cx="257.7" cy="176.3" r="3.4"></circle><circle class="g-novo" cx="249.7" cy="189.5" r="3.4"></circle><circle class="g-novo" cx="275.1" cy="176.7" r="3.4"></circle><circle class="g-novo" cx="257.7" cy="169.1" r="3.4"></circle><circle class="g-novo" cx="263.5" cy="179.5" r="3.4"></circle><circle class="g-novo" cx="281.6" cy="179.8" r="3.4"></circle><circle class="g-fora" cx="391.4" cy="48.5" r="3.4"></circle><circle class="g-fora" cx="415.5" cy="71.7" r="3.4"></circle><circle class="g-fora" cx="382.3" cy="71.6" r="3.4"></circle><circle class="g-fora" cx="382.3" cy="100.6" r="3.4"></circle><circle class="g-fora" cx="412.3" cy="75.0" r="3.4"></circle><circle class="g-fora" cx="398.1" cy="51.2" r="3.4"></circle><circle class="g-fora" cx="398.6" cy="56.3" r="3.4"></circle><circle class="g-fora" cx="406.6" cy="51.2" r="3.4"></circle><circle class="g-fora" cx="390.0" cy="80.7" r="3.4"></circle><circle class="g-fora" cx="418.1" cy="59.6" r="3.4"></circle><circle class="g-fora" cx="383.1" cy="77.7" r="3.4"></circle><circle class="g-fora" cx="409.4" cy="61.3" r="3.4"></circle><text class="g-th" x="50" y="232">known classes</text><line class="g-guia" x1="276" y1="188" x2="318" y2="206"></line><text class="g-th" x="322" y="204">new class,</text><text class="g-t" x="322" y="218">close to the known ones</text><text class="g-th" x="364" y="112">another domain</text><text class="g-t" x="364" y="126">sensor, region, year</text></svg>
+      <figcaption>Sketch of the representation space: what falls inside the boundary is classified; what falls outside is flagged.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-incerteza" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 1 · Methodological component</span>
+      <h3 class="anchored">Uncertainty modeling</h3>
+      <p class="lf-concept">Quantifying and calibrating how much the model does not know across classification, segmentation, and regression. The central tool is conformal prediction: instead of one class, the model returns a set that contains the true class with guaranteed probability.</p>
+      <ul class="lf-cases">
+        <li><strong>Calibration without instance labels.</strong> The <a href="../publications/articles/class-conditional-coverage-from-label-proportions-pac/class-conditional-coverage-from-label-proportions-pac.html">CP-LLP method</a> calibrates prediction sets with guaranteed class-conditional coverage using only label proportions per group.</li>
+        <li><strong>Hierarchical answers.</strong> In crop maps, the classifier answers the fine class when it is confident and falls back to a broader group when it is not. The stopping point is calibrated.</li>
+        <li><strong>Uncertainty on the map.</strong> In <a href="#floresta">canopy monitoring</a>, pixel-level predictive uncertainty organizes the territory into six operational classes and avoids false deforestation alerts in the Cerrado dry season.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#agricultura">Agriculture</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 204" role="img" aria-label="Levels of the land-use legend, from soybean to farming; the answer falls back a level as the required guarantee grows"><g class="lf-nivel" data-nivel="3"><rect x="20" y="16" width="430" height="38" rx="8"></rect><text x="36" y="40">Farming</text></g><path class="g-seta" d="M70 54 v8"></path><g class="lf-nivel" data-nivel="2"><rect x="54" y="62" width="362" height="38" rx="8"></rect><text x="70" y="86">Agriculture</text></g><path class="g-seta" d="M104 100 v8"></path><g class="lf-nivel" data-nivel="1"><rect x="88" y="108" width="294" height="38" rx="8"></rect><text x="104" y="132">Temporary crop</text></g><path class="g-seta" d="M138 146 v8"></path><g class="lf-nivel" data-nivel="0"><rect x="122" y="154" width="226" height="38" rx="8"></rect><text x="138" y="178">Soybean</text></g></svg><div class="lf-ctrl"><label for="lf-cobertura">Required guarantee</label><input id="lf-cobertura" type="range" min="80" max="99" step="1" value="90"><output for="lf-cobertura">90%</output></div>
+      <figcaption>Illustrative sketch: the higher the required guarantee, the higher in the legend the answer has to stop. Actual thresholds come from calibration.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-textual" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 1 · Methodological component</span>
+      <h3 class="anchored">Textual data modeling</h3>
+      <p class="lf-concept">Making language models operate on technical documents with traceable evidence and under confidentiality constraints: every claim points to the passage that supports it, and the corpus never leaves the environment.</p>
+      <ul class="lf-cases">
+        <li><strong>Contracts and proposals.</strong> OCR that preserves table structure, two-layer anonymization, classification into a taxonomy of segments and service types, and risk identification through retrieval-augmented generation. Each risk comes with cause, effect and document passage.</li>
+        <li><strong>Virtual student cohort.</strong> Agents given partial, controlled access to the reference material answer the generated questions, and their response patterns estimate the difficulty of each item before it reaches real candidates. Processing runs on open-weight models on internal servers.</li>
+        <li><strong>Territorial reports.</strong> The same public data generate reports with distinct narrative structures for the press, for technical readers and for the Public Prosecutor's Office.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#documentos">Documents</a> and <a href="#floresta">Forests</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 240" role="img" aria-label="Document page with anonymized passages and one highlighted passage, linked to a risk record with cause, effect and passage"><rect class="g-pagina" x="18" y="12" width="210" height="216" rx="6"></rect><rect class="g-linha" x="34" y="30" width="150" height="7" rx="2"></rect><rect class="g-linha" x="34" y="45" width="176" height="7" rx="2"></rect><rect class="g-tarja" x="104" y="44" width="54" height="9" rx="1"></rect><rect class="g-linha" x="34" y="60" width="168" height="7" rx="2"></rect><rect class="g-linha" x="34" y="75" width="120" height="7" rx="2"></rect><rect class="g-linha" x="34" y="98" width="176" height="7" rx="2"></rect><rect class="g-tarja" x="54" y="97" width="80" height="9" rx="1"></rect><rect class="g-linha" x="34" y="113" width="160" height="7" rx="2"></rect><rect class="g-trecho" x="34" y="128" width="176" height="7" rx="2"></rect><rect class="g-trecho" x="34" y="143" width="172" height="7" rx="2"></rect><rect class="g-linha" x="34" y="158" width="96" height="7" rx="2"></rect><rect class="g-linha" x="34" y="181" width="176" height="7" rx="2"></rect><rect class="g-tarja" x="130" y="180" width="60" height="9" rx="1"></rect><rect class="g-linha" x="34" y="196" width="140" height="7" rx="2"></rect><text class="g-t" x="34" y="218">p. 12</text><path class="g-elo" d="M212 137 C 250 137, 244 96, 276 96"></path><rect class="g-cartao" x="276" y="40" width="178" height="150" rx="10"></rect><text class="g-th" x="292" y="66">Risk</text><rect class="g-linha" x="292" y="74" width="120" height="7" rx="2"></rect><text class="g-th" x="292" y="100">Cause</text><rect class="g-linha" x="292" y="108" width="140" height="7" rx="2"></rect><text class="g-th" x="292" y="134">Effect</text><rect class="g-linha" x="292" y="142" width="104" height="7" rx="2"></rect><text class="g-th" x="292" y="168">Passage</text><rect class="g-trecho" x="292" y="176" width="96" height="7" rx="2"></rect><text class="g-t" x="396" y="183">p. 12</text></svg>
+      <figcaption>Names, companies and addresses are anonymized before analysis; each flag carries the passage and the page that support it.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-redes" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 2 · Substrate</span>
+      <h3 class="anchored">Networks of geolocated specialist models</h3>
+      <p class="lf-concept">A network of context-specialized models that routes, weights, and generates specialists on demand, using foundation models as a shared reference space.</p>
+      <ul class="lf-cases">
+        <li><strong>One model per tile.</strong> In crop classification, each Sentinel-1 tile has its own model, pre-trained without labels on the radar series of that tile and calibrated with MapBiomas labels.</li>
+        <li><strong>One model per region.</strong> In climate clustering, the same network design is trained separately for five regions of the country on the ERA5 reanalysis, from 1980 to 2025, which allows specialists to be compared across regions.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#clima">Climate</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 470 254" role="img" aria-label="Grid of territory tiles with a specialist model in each; a query is routed to the neighboring specialists"><rect class="g-tile" x="22" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="94" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="166" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="238" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="310" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="382" y="46" width="66" height="40" rx="5"></rect><rect class="g-tile" x="22" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="94" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="166" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="238" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="310" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="382" y="92" width="66" height="40" rx="5"></rect><rect class="g-tile" x="22" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="94" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="166" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="238" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="310" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="382" y="138" width="66" height="40" rx="5"></rect><rect class="g-tile" x="22" y="184" width="66" height="40" rx="5"></rect><rect class="g-tile" x="94" y="184" width="66" height="40" rx="5"></rect><rect class="g-tile" x="166" y="184" width="66" height="40" rx="5"></rect><rect class="g-tile" x="238" y="184" width="66" height="40" rx="5"></rect><rect class="g-tile" x="310" y="184" width="66" height="40" rx="5"></rect><rect class="g-tile" x="382" y="184" width="66" height="40" rx="5"></rect><line class="g-rota" x1="250" y1="126" x2="199" y2="112" stroke-width="3.2"></line><line class="g-rota" x1="250" y1="126" x2="271" y2="112" stroke-width="2.6"></line><line class="g-rota" x1="250" y1="126" x2="271" y2="158" stroke-width="1.8"></line><line class="g-rota" x1="250" y1="126" x2="199" y2="158" stroke-width="1.2"></line><circle class="g-a3s" cx="55" cy="66" r="5"></circle><circle class="g-a3s" cx="127" cy="66" r="5"></circle><circle class="g-a3s" cx="199" cy="66" r="5"></circle><circle class="g-a3s" cx="271" cy="66" r="5"></circle><circle class="g-a3s" cx="343" cy="66" r="5"></circle><circle class="g-a3s" cx="415" cy="66" r="5"></circle><circle class="g-a3s" cx="55" cy="112" r="5"></circle><circle class="g-a3s" cx="127" cy="112" r="5"></circle><circle class="g-a1" cx="199" cy="112" r="5"></circle><circle class="g-a1" cx="271" cy="112" r="5"></circle><circle class="g-a3s" cx="343" cy="112" r="5"></circle><circle class="g-a3s" cx="415" cy="112" r="5"></circle><circle class="g-a3s" cx="55" cy="158" r="5"></circle><circle class="g-a3s" cx="127" cy="158" r="5"></circle><circle class="g-a1" cx="199" cy="158" r="5"></circle><circle class="g-a1" cx="271" cy="158" r="5"></circle><circle class="g-a3s" cx="343" cy="158" r="5"></circle><circle class="g-a3s" cx="415" cy="158" r="5"></circle><circle class="g-a3s" cx="55" cy="204" r="5"></circle><circle class="g-a3s" cx="127" cy="204" r="5"></circle><circle class="g-a3s" cx="199" cy="204" r="5"></circle><circle class="g-a3s" cx="271" cy="204" r="5"></circle><circle class="g-a3s" cx="343" cy="204" r="5"></circle><circle class="g-a3s" cx="415" cy="204" r="5"></circle><rect class="g-consulta" x="244" y="120" width="11" height="11" transform="rotate(45 250 126)"></rect><rect class="g-faixa" x="22" y="10" width="426" height="24" rx="12"></rect><text class="g-th" x="235" y="26" text-anchor="middle">foundation model: shared reference space</text><text class="g-t" x="22" y="246">one specialist per tile</text><text class="g-t" x="448" y="246" text-anchor="end">query routed and weighted among neighbors</text></svg>
+      <figcaption>Sketch of the network: the specialists closest to the query answer with greater weight.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-sistemas" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Layer 3 · Coupled systems science</span>
+      <h3 class="anchored">Geospatial systems interaction</h3>
+      <p class="lf-concept">Measuring how climate, forests, and agriculture influence one another in chains, and how the strength of each link varies by biome.</p>
+      <ul class="lf-cases">
+        <li><strong>Climate and crop loss.</strong> A database built from SICOR, of the Central Bank of Brazil, gathers the rural credit operations insured by PROAGRO from 2013 to 2026 for soybean, corn and cotton, with loss notifications and georeferenced plots. It supports the study of the effect of drought, excessive rain and frost on yield.</li>
+        <li><strong>Climate and yield.</strong> <a href="#agricultura">Soybean yield forecasting</a> per municipality combines the Sentinel-2 series along the season with daily climate.</li>
+        <li><strong>Ocean and regional climate.</strong> The climate states learned over the Cerrado are associated with El Niño even though no index of the phenomenon enters training.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#agricultura">Agriculture</a> and <a href="#clima">Climate</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <svg viewbox="0 0 522 224" role="img" aria-label="Chain of influence between the equatorial Pacific, regional climate, crops, forest and insured loss, with the dataset that observes each link"><defs><marker id="lf-ponta" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="g-ponta" d="M1 1 L9 5 L1 9"></path></marker></defs><rect class="g-cartao" x="8" y="92" width="150" height="52" rx="10"></rect><text class="g-th" x="83" y="115" text-anchor="middle">Equatorial Pacific</text><text class="g-ts" x="83" y="132" text-anchor="middle">Oceanic Niño Index</text><rect class="g-cartao" x="186" y="92" width="150" height="52" rx="10"></rect><text class="g-th" x="261" y="115" text-anchor="middle">Regional climate</text><text class="g-ts" x="261" y="132" text-anchor="middle">daily temperature and rainfall</text><rect class="g-cartao" x="364" y="22" width="150" height="52" rx="10"></rect><text class="g-th" x="439" y="45" text-anchor="middle">Crops</text><text class="g-ts" x="439" y="62" text-anchor="middle">plots and yield</text><rect class="g-cartao" x="364" y="162" width="150" height="52" rx="10"></rect><text class="g-th" x="439" y="185" text-anchor="middle">Forest</text><text class="g-ts" x="439" y="202" text-anchor="middle">canopy and degradation</text><path class="g-fluxo" d="M158 118 H178" marker-end="url(#lf-ponta)"></path><path class="g-fluxo" d="M336 108 C 352 108, 346 48, 356 48" marker-end="url(#lf-ponta)"></path><path class="g-fluxo" d="M336 128 C 352 128, 346 188, 356 188" marker-end="url(#lf-ponta)"></path><path class="g-fluxo" d="M439 74 V88" marker-end="url(#lf-ponta)"></path><rect class="g-faixa" x="364" y="94" width="150" height="46" rx="10"></rect><text class="g-th" x="439" y="113" text-anchor="middle">Insured loss</text><text class="g-ts" x="439" y="129" text-anchor="middle">PROAGRO, 2013 to 2026</text></svg>
+      <figcaption>The links the line measures and the dataset that observes each one.</figcaption>
+    </figure>
+  </article>
+
+  <article id="linha-climatica" class="lf reveal">
+    <div class="lf-text">
+      <span class="rsec-kicker">Spans layers 1 and 3</span>
+      <h3 class="anchored">Climate modeling</h3>
+      <p class="lf-concept">Extreme events, teleconnections, and climate regimes treated as modeling objects in their own right. Climate is the only area that is also a line: teleconnection, regime and extreme event are objects defined by the domain, with methods that do not exist outside it.</p>
+      <ul class="lf-cases">
+        <li><strong>Learned regimes.</strong> Daily minimum and maximum temperature fields of the Cerrado, from 1961 to 2024, are <a href="../publications/articles/deep-clustering-for-climate-analyzing-teleconnections/deep-clustering-for-climate-analyzing-teleconnections.html">discretized into 30 states</a> by a Masked Siamese Network. Each day receives a state, and the sequence becomes a compact representation of regional variability.</li>
+        <li><strong>Extreme threats.</strong> For <a href="#clima">electric power infrastructure</a>, the laboratory models five threats (extreme winds, storms, heavy rainfall, wildfires, and maximum temperatures) with an ensemble of six global climate models across three emission scenarios.</li>
+      </ul>
+      <p class="lf-where">Applied in <a href="#clima">Climate</a>.</p>
+    </div>
+    <figure class="lf-fig figure">
+      <a href="../publications/articles/deep-clustering-for-climate-analyzing-teleconnections/deep-clustering-for-climate-analyzing-teleconnections.html"><img src="../publications/articles/deep-clustering-for-climate-analyzing-teleconnections/figura1.png" alt="Map of maximum temperature in Brazil with the Cerrado study region highlighted and enlarged alongside" width="1261" height="499" loading="lazy" class="figure-img"></a>
+      <figcaption>Maximum temperature in Brazil and the Cerrado region used to train and evaluate the climate state model.</figcaption>
+    </figure>
+  </article>
+
+  <script>
+    // Ficha de incerteza: a garantia exigida define em que nível da legenda a resposta para.
+    (function () {
+      var ctrl = document.getElementById("lf-cobertura");
+      if (!ctrl) return;
+      var saida = ctrl.parentNode.querySelector("output");
+      var niveis = ctrl.closest(".lf-fig").querySelectorAll(".lf-nivel");
+      function atualizar() {
+        var v = Number(ctrl.value);
+        var alvo = v <= 85 ? 0 : v <= 92 ? 1 : v <= 97 ? 2 : 3;
+        saida.textContent = v + "%";
+        for (var i = 0; i < niveis.length; i++) {
+          niveis[i].classList.toggle("is-on", Number(niveis[i].getAttribute("data-nivel")) === alvo);
+        }
+      }
+      ctrl.addEventListener("input", atualizar);
+      atualizar();
+    })();
+  </script>
+<nav class="view-nav" aria-label="Section navigation">
+  <a class="back-link" href="#documentos"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"></path></svg><span>Back to Documents</span></a>
+</nav>
 </section>
 
 </div>
 
-<aside class="side-toc" data-spy="" aria-label="Contents">
+<aside class="side-toc" data-views="" aria-label="Contents">
 <div class="side-toc-body">
   <div class="side-toc-title">Contents</div>
   <ul>
-    <li><a class="side-toc-link active" href="#agricultura">Agriculture</a></li>
-    <li><a class="side-toc-link" href="#floresta">Forests</a></li>
-    <li><a class="side-toc-link" href="#clima">Climate</a></li>
-    <li><a class="side-toc-link" href="#cidades">Cities</a></li>
-    <li><a class="side-toc-link" href="#documentos">Documents</a></li>
-    <li><a class="side-toc-link" href="#linhas">Research lines</a></li>
+    <li><a class="side-toc-link active" data-view="visao-geral" href="#visao-geral" role="button" tabindex="0">Overview</a></li>
+    <li><a class="side-toc-link" data-view="agricultura" href="#agricultura" role="button" tabindex="0">Agriculture</a></li>
+    <li><a class="side-toc-link" data-view="floresta" href="#floresta" role="button" tabindex="0">Forests</a></li>
+    <li><a class="side-toc-link" data-view="clima" href="#clima" role="button" tabindex="0">Climate</a></li>
+    <li><a class="side-toc-link" data-view="cidades" href="#cidades" role="button" tabindex="0">Cities</a></li>
+    <li><a class="side-toc-link" data-view="documentos" href="#documentos" role="button" tabindex="0">Documents</a></li>
+    <li><a class="side-toc-link" data-view="linhas" href="#linhas" role="button" tabindex="0">Research lines</a></li>
   </ul>
 </div>
 </aside>
@@ -1809,6 +1994,16 @@ ul.task-list li input[type="checkbox"] {
             }
           }
         }
+        // Endereço com a âncora de uma lâmina (#parceiro-...) chega com ela aberta
+        function abrirPeloEndereco() {
+          var id = decodeURIComponent((window.location.hash || "").replace("#", ""));
+          var alvo = id ? document.getElementById(id) : null;
+          if (!alvo || alvo.parentNode !== container) return;
+          ativarLamina(alvo);
+          setTimeout(function () { alvo.scrollIntoView({ block: "center" }); }, 80);
+        }
+        abrirPeloEndereco();
+        window.addEventListener("hashchange", abrirPeloEndereco);
         for (var j = 0; j < blades.length; j++) {
           (function (blade) {
             blade.addEventListener("mouseenter", function () {
@@ -1862,6 +2057,59 @@ ul.task-list li input[type="checkbox"] {
         }
       }, { rootMargin: "-20% 0px -70% 0px" });
       for (var pr = 0; pr < pares.length; pr++) espiao.observe(pares[pr][0]);
+    }
+
+    // Sumário lateral como seletor de vistas (Pesquisa): cada item mostra uma
+    // seção por vez. Uma âncora de dentro de uma vista, vinda do endereço ou de
+    // um link da página, abre a vista que a contém.
+    var sumarioVistas = document.querySelector(".side-toc[data-views]");
+    if (sumarioVistas) {
+      var vistasPagina = document.querySelectorAll(".page-view");
+      var abasVista = sumarioVistas.querySelectorAll(".side-toc-link[data-view]");
+      var vistaDe = function (id) {
+        var alvo = id ? document.getElementById(id) : null;
+        var vista = alvo ? alvo.closest(".page-view") : null;
+        return vista ? vista.getAttribute("data-view") : null;
+      };
+      var mostrarVista = function (nome, rolar) {
+        for (var v = 0; v < vistasPagina.length; v++) {
+          vistasPagina[v].hidden = vistasPagina[v].getAttribute("data-view") !== nome;
+        }
+        for (var a = 0; a < abasVista.length; a++) {
+          abasVista[a].classList.toggle("active", abasVista[a].getAttribute("data-view") === nome);
+        }
+        // mapas e gráficos medem a própria largura, que é zero enquanto a vista está oculta
+        window.dispatchEvent(new Event("resize"));
+        revelarVisiveis();
+        if (rolar) window.scrollTo({ top: 0, behavior: "auto" });
+      };
+      // âncora de um trecho dentro da vista (uma ficha de linha de pesquisa, por exemplo)
+      var rolarAteTrecho = function (id) {
+        var alvo = document.getElementById(id);
+        if (alvo && !alvo.classList.contains("page-view") && alvo.offsetHeight) alvo.scrollIntoView({ block: "start" });
+      };
+      document.addEventListener("click", function (evento) {
+        var link = evento.target.closest("a[href*='#']");
+        if (!link || link.host !== window.location.host || link.pathname !== window.location.pathname) return;
+        var id = decodeURIComponent(link.hash.replace("#", ""));
+        var nome = vistaDe(id);
+        if (!nome) return;
+        evento.preventDefault();
+        mostrarVista(nome, true);
+        rolarAteTrecho(id);
+        history.replaceState(null, "", "#" + id);
+      });
+      var idDoEndereco = function () {
+        return decodeURIComponent((window.location.hash || "").replace("#", ""));
+      };
+      mostrarVista(vistaDe(idDoEndereco()) || vistasPagina[0].getAttribute("data-view"), false);
+      rolarAteTrecho(idDoEndereco());
+      window.addEventListener("hashchange", function () {
+        var nome = vistaDe(idDoEndereco());
+        if (!nome) return;
+        mostrarVista(nome, true);
+        rolarAteTrecho(idDoEndereco());
+      });
     }
 
     var comparadores = document.querySelectorAll(".compare");

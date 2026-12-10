@@ -399,7 +399,7 @@ toc: false
 <p class="section-lead">The laboratory collaborates closely with Fundação Getulio Vargas research centers and civil society organizations to connect data science methods with real-world challenges.</p>
 
 <div class="partner-blades reveal" id="partner-blades">
-  <article class="blade-card is-active" tabindex="0" role="button" aria-expanded="true" data-index="0">
+  <article id="parceiro-coiab" class="blade-card is-active" tabindex="0" role="button" aria-expanded="true" data-index="0">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M50 18 C35 18 24 30 24 45 C24 55 29 63 36 67 L36 84 L64 84 L64 67 C71 63 76 55 76 45 C76 30 65 18 50 18 Z M50 18 L50 84 M36 45 L50 35 L64 45 M36 60 L50 50 L64 60"/></svg>
     </div>
@@ -408,11 +408,12 @@ toc: false
       <span class="blade-kicker">01</span>
       <div class="blade-title">COIAB</div>
       <p class="blade-desc">Coordination of Indigenous Organizations of the Brazilian Amazon. Joint work on territorial monitoring tools and the protection of Indigenous lands across the Amazon.</p>
+      <a class="back-link blade-link" href="https://coiab.org.br/" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>
 
-  <article class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="1">
+  <article id="parceiro-fgv-agro" class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="1">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 78 Q50 68 80 78 M15 88 Q50 78 85 88 M50 72 V36 M50 36 C50 20 28 20 28 36 C28 50 50 48 50 48 M50 42 C50 28 72 28 72 42 C72 54 50 52 50 52"/></svg>
     </div>
@@ -421,24 +422,26 @@ toc: false
       <span class="blade-kicker">02</span>
       <div class="blade-title">FGV Agro</div>
       <p class="blade-desc">Center for Agribusiness Studies. Territorial-scale crop parcel mapping and predictive models for harvest tracking and sustainable rural credit.</p>
+      <a class="back-link blade-link" href="https://agro.fgv.br/" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>
 
-  <article class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="2">
+  <article id="parceiro-fgvces" class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="2">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="32"/><path d="M50 22 A28 28 0 0 1 78 50 M78 50 L72 44 M78 50 L84 44 M50 78 A28 28 0 0 1 22 50 M22 50 L28 56 M22 50 L16 56 M50 36 C42 44 42 56 50 64 C58 56 58 44 50 36 Z"/></svg>
     </div>
-    <span class="blade-spine" aria-hidden="true">FGV CES</span>
+    <span class="blade-spine" aria-hidden="true">FGVces</span>
     <div class="blade-content">
       <span class="blade-kicker">03</span>
-      <div class="blade-title">FGV CES</div>
+      <div class="blade-title">FGVces</div>
       <p class="blade-desc">Center for Sustainability Studies. Sustainability indicators, ecological integrity metrics, and socio-environmental policy research.</p>
+      <a class="back-link blade-link" href="https://eaesp.fgv.br/centros/centro-estudos-sustentabilidade" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>
 
-  <article class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="3">
+  <article id="parceiro-fgv-ceri" class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="3">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="45" width="22" height="42" rx="3"/><rect x="56" y="25" width="22" height="62" rx="3"/><line x1="14" y1="87" x2="86" y2="87"/><path d="M33 30 L45 15 L43 25 L55 12"/></svg>
     </div>
@@ -447,11 +450,12 @@ toc: false
       <span class="blade-kicker">04</span>
       <div class="blade-title">FGV CERI</div>
       <p class="blade-desc">Center for Regulation and Infrastructure Studies. Sustainable infrastructure, energy transition, and regulation of environmental assets.</p>
+      <a class="back-link blade-link" href="https://ceri.fgv.br/" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>
 
-  <article class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="4">
+  <article id="parceiro-fgv-projetos" class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="4">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="32"/><polygon points="50,26 57,43 74,50 57,57 50,74 43,57 26,50 43,43"/><circle cx="50" cy="50" r="4" fill="currentColor"/></svg>
     </div>
@@ -460,11 +464,12 @@ toc: false
       <span class="blade-kicker">05</span>
       <div class="blade-title">FGV Projetos</div>
       <p class="blade-desc">Technical advisory unit. Applying analytical solutions to sustainable development projects and public policy initiatives.</p>
+      <a class="back-link blade-link" href="https://projetos.fgv.br/" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>
 
-  <article class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="5">
+  <article id="parceiro-fgv-pmo" class="blade-card" tabindex="0" role="button" aria-expanded="false" data-index="5">
     <div class="blade-watermark">
       <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="22" width="60" height="58" rx="8"/><line x1="20" y1="40" x2="80" y2="40"/><circle cx="36" cy="58" r="5" fill="currentColor"/><circle cx="52" cy="58" r="5" fill="currentColor"/><circle cx="68" cy="58" r="5" fill="currentColor"/><polyline points="32 30 40 30 48 30"/></svg>
     </div>
@@ -473,6 +478,7 @@ toc: false
       <span class="blade-kicker">06</span>
       <div class="blade-title">FGV PMO</div>
       <p class="blade-desc">FGV Project Management Office. Institutional coordination, governance for research initiatives, and support for strategic partnership programs.</p>
+      <a class="back-link blade-link" href="https://fgvpmo.fgv.br/" target="_blank" rel="noopener"><span>Visit official page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
     </div>
     <div class="blade-indicator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></div>
   </article>

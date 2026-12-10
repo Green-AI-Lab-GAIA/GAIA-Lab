@@ -1,0 +1,66 @@
+---
+title: "Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels"
+paper-authors: "Dário Augusto Borges Oliveira, Yuri F. Saporito"
+venue: "arXiv preprint"
+pub-date: "Dezembro de 2026"
+date: 2026-12-03
+image: miniatura.png
+snippet: "O método CP-LLP calibra conjuntos de predição com cobertura garantida por classe usando apenas proporções de rótulos por grupo, sem rótulos individuais."
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="page-shell">
+<div class="page-main">
+```
+
+:::: {.pub-detail}
+
+::: {.pub-detail-thumb}
+[![](miniatura.png)](https://arxiv.org/abs/2612.06183)
+:::
+
+::: {.pub-detail-meta}
+**Autores:** Dário Augusto Borges Oliveira, Yuri F. Saporito
+
+**Publicação:** Dezembro de 2026, arXiv preprint arXiv:2612.06183
+
+[Acessar o artigo](https://arxiv.org/abs/2612.06183){.pub-btn}
+:::
+
+::::
+
+## Resumo
+
+O aprendizado a partir de proporções de rótulos (LLP, na sigla em inglês) permite treinar um classificador quando os únicos rótulos disponíveis descrevem a composição de um grupo. Sem rótulos individuais, porém, é difícil avaliar com que frequência um conjunto de predição contém a classe verdadeira. Propomos o CP-LLP, um método que estima a cobertura condicional à classe a partir das diferenças de composição entre os grupos (bags) de calibração. Para cada classe candidata, observamos a fração de instâncias de cada bag para as quais o classificador inclui essa classe no conjunto de predição. A regressão dessas frequências sobre as proporções conhecidas dos bags fornece uma estimativa da cobertura, a partir da qual selecionamos um limiar para cada classe. Sob as hipóteses usuais de LLP e uma matriz de proporções de posto completo, os conjuntos resultantes atingem a cobertura-alvo simultaneamente para todas as classes, com garantia PAC em amostra finita. A precisão da calibração depende de um tamanho amostral efetivo determinado pela composição dos bags, e mostramos que a taxa de estimação resultante é ótima no sentido minimax. Em 5.760 calibrações em Fashion-MNIST, CIFAR-10, SVHN e EuroSAT, a cobertura empírica nunca ficou mais de dois pontos percentuais abaixo do alvo em nenhuma classe, enquanto a calibração com pseudorrótulos errou o alvo em quase todas as rodadas. Com tamanhos amostrais efetivos acima de cerca de 800, nossos conjuntos de predição ficaram a cerca de 10% do tamanho dos calibrados com rótulos individuais sob o mesmo critério PAC.
+
+:::: {.pub-figures}
+![Como o CP-LLP calibra uma classe, em uma ilustração com duas classes gaussianas, 80 bags de 50 instâncias com composições Dirichlet(1, 1), α = δ = 0,1 e o limite de Hoeffding. (a) Em um limiar fixo t, a fração de cada bag cujo conjunto contém a classe 1 contra a proporção da classe 1 no bag. A reta de mínimos quadrados estima a cobertura c₁(t) em um bag só com a classe 1 (ponto cheio) e a taxa de inclusão da classe 2 em um bag sem a classe 1 (ponto vazado). (b) Repetir o ajuste em cada limiar fornece a curva de cobertura estimada; subtrair a folga fornece um limite inferior, e o limiar τ̂₁ é o menor ponto da grade alcançado ao percorrê-la de cima para baixo enquanto o limite permanece acima de 1 − α. O limiar oráculo τ₁* usa a curva verdadeira.](figura1.png)
+
+![Cobertura de cada classe do CIFAR-10 em 60 calibrações (bags de N = 50, composições Dirichlet(0,1), 16.000 imagens de calibração, α = δ = 0,1): mediana (círculo) e intervalo de 5% a 95% (barra), avaliados nas 10.000 imagens de teste. O CP-LLP usa apenas as proporções dos bags; o PAC com rótulos e o conformal por divisão usam os rótulos individuais das mesmas imagens de calibração.](figura2.png)
+::::
+
+## Como citar
+
+```bibtex
+@misc{oliveira2026classconditional,
+  title         = {Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels},
+  author        = {Oliveira, Dário Augusto Borges and Saporito, Yuri F.},
+  year          = {2026},
+  eprint        = {2612.06183},
+  archivePrefix = {arXiv}
+}
+```
+
+```{=html}
+<a class="back-link" href="/publications/">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+  <span>Voltar para as publicações</span>
+</a>
+```
+
+```{=html}
+</div>
+</div>
+```
