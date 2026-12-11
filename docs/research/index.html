@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="icon" type="image/png" href="../icon/favicon-light.png">
 
 
-<link rel="stylesheet" href="../styles.css?v=1d4fc0cc">
+<link rel="stylesheet" href="../styles.css?v=17926cdc">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -309,7 +309,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Pesquisa</h1>
+<h1 class="title">Frentes de pesquisa</h1>
 </div>
 
 
@@ -448,7 +448,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="agricultura" class="rsec page-view" data-view="agricultura" hidden="">
   <span id="agriculture"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">01</div>
     <div>
       <h2 class="anchored">Agricultura</h2>
     </div>
@@ -790,7 +789,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="floresta" class="rsec page-view" data-view="floresta" hidden="">
   <span id="forests"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">02</div>
     <div>
       <h2 class="anchored">Floresta</h2>
     </div>
@@ -1028,7 +1026,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="clima" class="rsec page-view" data-view="clima" hidden="">
   <span id="climate"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">03</div>
     <div>
       <h2 class="anchored">Clima</h2>
     </div>
@@ -1156,7 +1153,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="cidades" class="rsec page-view" data-view="cidades" hidden="">
   <span id="cities"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">04</div>
     <div>
       <h2 class="anchored">Cidades</h2>
     </div>
@@ -1182,7 +1178,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="documentos" class="rsec page-view" data-view="documentos" hidden="">
   <span id="documents"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">05</div>
     <div>
       <h2 class="anchored">Documentos técnicos e institucionais</h2>
     </div>
@@ -1219,7 +1214,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="linhas" class="rsec page-view" data-view="linhas" hidden="">
   <span id="lines"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">06</div>
     <div>
       <h2 class="anchored">Linhas metodológicas em quatro camadas</h2>
     </div>
@@ -1447,17 +1441,17 @@ ul.task-list li input[type="checkbox"] {
 
 </div>
 
-<aside class="side-toc" data-views="" aria-label="Sumário">
-<div class="side-toc-body">
-  <div class="side-toc-title">Sumário</div>
+<aside class="sumario" data-views="" aria-label="Sumário">
+<div class="sumario-corpo">
+  <div class="sumario-titulo">Sumário</div>
   <ul>
-    <li><a class="side-toc-link active" data-view="visao-geral" href="#visao-geral" role="button" tabindex="0">Visão geral</a></li>
-    <li><a class="side-toc-link" data-view="agricultura" href="#agricultura" role="button" tabindex="0">Agricultura</a></li>
-    <li><a class="side-toc-link" data-view="floresta" href="#floresta" role="button" tabindex="0">Floresta</a></li>
-    <li><a class="side-toc-link" data-view="clima" href="#clima" role="button" tabindex="0">Clima</a></li>
-    <li><a class="side-toc-link" data-view="cidades" href="#cidades" role="button" tabindex="0">Cidades</a></li>
-    <li><a class="side-toc-link" data-view="documentos" href="#documentos" role="button" tabindex="0">Documentos</a></li>
-    <li><a class="side-toc-link" data-view="linhas" href="#linhas" role="button" tabindex="0">Linhas de pesquisa</a></li>
+    <li><a class="sumario-link active" data-view="visao-geral" href="#visao-geral" role="button" tabindex="0">Visão geral</a></li>
+    <li><a class="sumario-link" data-view="agricultura" href="#agricultura" role="button" tabindex="0">Agricultura</a></li>
+    <li><a class="sumario-link" data-view="floresta" href="#floresta" role="button" tabindex="0">Floresta</a></li>
+    <li><a class="sumario-link" data-view="clima" href="#clima" role="button" tabindex="0">Clima</a></li>
+    <li><a class="sumario-link" data-view="cidades" href="#cidades" role="button" tabindex="0">Cidades</a></li>
+    <li><a class="sumario-link" data-view="documentos" href="#documentos" role="button" tabindex="0">Documentos</a></li>
+    <li><a class="sumario-link" data-view="linhas" href="#linhas" role="button" tabindex="0">Linhas de pesquisa</a></li>
   </ul>
 </div>
 </aside>
@@ -1469,11 +1463,11 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script>
 /* Secao de listagem sem ninguem nao e publicada: o script oculta tanto a secao
-   no corpo da pagina quanto o link e o item li correspondente no sumario lateral,
+   no corpo da pagina quanto o link e o item li correspondente no sumario,
    evitando acumulo de gaps no flexbox. Paginas com abas de filtro ficam de fora. */
 (function () {
   function esconderSecoesVazias() {
-    if (document.querySelector(".side-toc-link[data-view]")) return;
+    if (document.querySelector(".sumario-link[data-view]")) return;
 
     var listagens = document.querySelectorAll("section.level2 > .quarto-listing");
     for (var i = 0; i < listagens.length; i++) {
@@ -1486,7 +1480,7 @@ ul.task-list li input[type="checkbox"] {
 
       var secId = secao.id || "";
       var secIdDecoded = decodeURIComponent(secId);
-      var links = document.querySelectorAll(".side-toc-link");
+      var links = document.querySelectorAll(".sumario-link");
       for (var j = 0; j < links.length; j++) {
         var a = links[j];
         var href = a.getAttribute("href") || "";
@@ -2094,9 +2088,9 @@ ul.task-list li input[type="checkbox"] {
       })(bladeContainers[bcIdx]);
     }
 
-    // Sumário lateral com espião de rolagem: destaca no sumário a seção
+    // Sumário com espião de rolagem: destaca no sumário a seção
     // atualmente visível (páginas com âncoras, como a de Pesquisa)
-    var sumario = document.querySelector(".side-toc[data-spy]");
+    var sumario = document.querySelector(".sumario[data-spy]");
     if (sumario) {
       var linksSumario = sumario.querySelectorAll("a[href*='#']");
       var pares = [];
@@ -2128,13 +2122,13 @@ ul.task-list li input[type="checkbox"] {
       for (var pr = 0; pr < pares.length; pr++) espiao.observe(pares[pr][0]);
     }
 
-    // Sumário lateral como seletor de vistas (Pesquisa): cada item mostra uma
+    // Sumário como seletor de vistas (Pesquisa): cada item mostra uma
     // seção por vez. Uma âncora de dentro de uma vista, vinda do endereço ou de
     // um link da página, abre a vista que a contém.
-    var sumarioVistas = document.querySelector(".side-toc[data-views]");
+    var sumarioVistas = document.querySelector(".sumario[data-views]");
     if (sumarioVistas) {
       var vistasPagina = document.querySelectorAll(".page-view");
-      var abasVista = sumarioVistas.querySelectorAll(".side-toc-link[data-view]");
+      var abasVista = sumarioVistas.querySelectorAll(".sumario-link[data-view]");
       var vistaDe = function (id) {
         var alvo = id ? document.getElementById(id) : null;
         var vista = alvo ? alvo.closest(".page-view") : null;
@@ -4560,7 +4554,7 @@ ul.task-list li input[type="checkbox"] {
     if (!raiz) return;
 
     var POR_PAGINA = 10;
-    var abas = document.querySelectorAll(".side-toc-link[data-view]");
+    var abas = document.querySelectorAll(".sumario-link[data-view]");
     var vistas = document.querySelectorAll(".pub-view");
     var campo = document.getElementById("pub-search-input");
     var lupa = document.getElementById("pub-search-btn");

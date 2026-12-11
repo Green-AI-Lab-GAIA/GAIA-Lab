@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="icon" type="image/png" href="../icon/favicon-light.png">
 
 
-<link rel="stylesheet" href="../styles.css?v=1d4fc0cc">
+<link rel="stylesheet" href="../styles.css?v=17926cdc">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -309,7 +309,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Contato</h1>
+<h1 class="title">Oportunidades e colaboração</h1>
 </div>
 
 
@@ -328,7 +328,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="page-shell">
 <div class="page-main">
-<p>O GAIA Lab está aberto a estudantes e pesquisadores interessados em inteligência artificial aplicada a sensoriamento remoto, clima, florestas, agricultura e cidades, e também a parcerias, colaborações e trocas de ideia.</p>
+<p>O GAIA Lab está aberto a parcerias, colaborações e trocas de ideia, e a estudantes e pesquisadores interessados em inteligência artificial aplicada a sensoriamento remoto, clima, florestas, agricultura, cidades e processamento de linguagem natural, ou em pesquisa metodológica em aprendizado de máquina.</p>
 <p>Se você está em dúvida sobre nos escrever, sugerimos que preencha o formulário abaixo! :)</p>
 <form id="join-form" class="join-form" data-idioma="pt" data-endpoint="https://script.google.com/macros/s/AKfycbwfOl6sXBq-WGeNR-ojyiNEL6nS6V5G91wcpRL_f-XyYNHUWJoYdkiL9roQlmgf89uCxg/exec" data-token="gaia-contato-9f3c71" data-msg-enviando="Enviando..." data-msg-ok="Mensagem enviada. Responderemos por e-mail." data-msg-erro="Não foi possível enviar. Escreva direto para o e-mail ao lado." data-msg-rapido="Confira os dados e envie de novo." data-msg-outro="Diga em poucas palavras qual é o motivo." data-msg-tamanho="O arquivo deve ter no máximo 10 MB." data-msg-lendo="Preparando arquivo..." data-msg-erro-arquivo="Não foi possível ler o arquivo selecionado." data-lbl-motivo="Motivo" data-lbl-mensagem="Mensagem" data-lbl-email="E-mail" data-msg-assunto="Contato pelo site do GAIA Lab">
   <label for="join-nome">Nome <span class="join-req" aria-hidden="true">*</span></label>
@@ -383,11 +383,11 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script>
 /* Secao de listagem sem ninguem nao e publicada: o script oculta tanto a secao
-   no corpo da pagina quanto o link e o item li correspondente no sumario lateral,
+   no corpo da pagina quanto o link e o item li correspondente no sumario,
    evitando acumulo de gaps no flexbox. Paginas com abas de filtro ficam de fora. */
 (function () {
   function esconderSecoesVazias() {
-    if (document.querySelector(".side-toc-link[data-view]")) return;
+    if (document.querySelector(".sumario-link[data-view]")) return;
 
     var listagens = document.querySelectorAll("section.level2 > .quarto-listing");
     for (var i = 0; i < listagens.length; i++) {
@@ -400,7 +400,7 @@ ul.task-list li input[type="checkbox"] {
 
       var secId = secao.id || "";
       var secIdDecoded = decodeURIComponent(secId);
-      var links = document.querySelectorAll(".side-toc-link");
+      var links = document.querySelectorAll(".sumario-link");
       for (var j = 0; j < links.length; j++) {
         var a = links[j];
         var href = a.getAttribute("href") || "";
@@ -1008,9 +1008,9 @@ ul.task-list li input[type="checkbox"] {
       })(bladeContainers[bcIdx]);
     }
 
-    // Sumário lateral com espião de rolagem: destaca no sumário a seção
+    // Sumário com espião de rolagem: destaca no sumário a seção
     // atualmente visível (páginas com âncoras, como a de Pesquisa)
-    var sumario = document.querySelector(".side-toc[data-spy]");
+    var sumario = document.querySelector(".sumario[data-spy]");
     if (sumario) {
       var linksSumario = sumario.querySelectorAll("a[href*='#']");
       var pares = [];
@@ -1042,13 +1042,13 @@ ul.task-list li input[type="checkbox"] {
       for (var pr = 0; pr < pares.length; pr++) espiao.observe(pares[pr][0]);
     }
 
-    // Sumário lateral como seletor de vistas (Pesquisa): cada item mostra uma
+    // Sumário como seletor de vistas (Pesquisa): cada item mostra uma
     // seção por vez. Uma âncora de dentro de uma vista, vinda do endereço ou de
     // um link da página, abre a vista que a contém.
-    var sumarioVistas = document.querySelector(".side-toc[data-views]");
+    var sumarioVistas = document.querySelector(".sumario[data-views]");
     if (sumarioVistas) {
       var vistasPagina = document.querySelectorAll(".page-view");
-      var abasVista = sumarioVistas.querySelectorAll(".side-toc-link[data-view]");
+      var abasVista = sumarioVistas.querySelectorAll(".sumario-link[data-view]");
       var vistaDe = function (id) {
         var alvo = id ? document.getElementById(id) : null;
         var vista = alvo ? alvo.closest(".page-view") : null;
@@ -3474,7 +3474,7 @@ ul.task-list li input[type="checkbox"] {
     if (!raiz) return;
 
     var POR_PAGINA = 10;
-    var abas = document.querySelectorAll(".side-toc-link[data-view]");
+    var abas = document.querySelectorAll(".sumario-link[data-view]");
     var vistas = document.querySelectorAll(".pub-view");
     var campo = document.getElementById("pub-search-input");
     var lupa = document.getElementById("pub-search-btn");

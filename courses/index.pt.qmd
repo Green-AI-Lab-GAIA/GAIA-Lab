@@ -1,5 +1,5 @@
 ---
-title: "Cursos"
+title: "Ensino e formação"
 # Disciplinas ministradas por integrantes do laboratório na FGV EMAp.
 resources:
   - "images/"
@@ -19,7 +19,7 @@ toc: false
     <img class="course-image" src="images/redes-neurais-e-aprendizado-profundo.svg"
          alt="Redes Neurais e Aprendizado Profundo">
     <div class="course-info">
-      <span class="course-level">Pós-graduação em Matemática Aplicada e Ciência de Dados, EMAp</span>
+      <span class="course-level">Pós-graduação em Matemática Aplicada e Ciência de Dados, FGV EMAp</span>
       <div class="course-title">Redes Neurais e Aprendizado Profundo</div>
       <ul class="course-details">
         <li><strong>Professor:</strong> Dário Oliveira</li>
@@ -35,7 +35,7 @@ toc: false
     <img class="course-image" src="images/aprendizado-profundo.svg"
          alt="Aprendizado Profundo">
     <div class="course-info">
-      <span class="course-level">Graduação em Ciência de Dados e IA, EMAp</span>
+      <span class="course-level">Graduação em Ciência de Dados e IA, FGV EMAp</span>
       <div class="course-title">Aprendizado Profundo</div>
       <ul class="course-details">
         <li><strong>Professor:</strong> Dário Oliveira</li>

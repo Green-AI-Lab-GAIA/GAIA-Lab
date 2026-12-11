@@ -1,5 +1,5 @@
 ---
-title: "Sobre"
+title: "Quem somos"
 # A galeria fica em _galeria.pt.qmd, com as legendas das fotos.
 resources:
   - "images/"

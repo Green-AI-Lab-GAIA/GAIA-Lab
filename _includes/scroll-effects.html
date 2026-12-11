@@ -254,9 +254,9 @@
       })(bladeContainers[bcIdx]);
     }
 
-    // Sumário lateral com espião de rolagem: destaca no sumário a seção
+    // Sumário com espião de rolagem: destaca no sumário a seção
     // atualmente visível (páginas com âncoras, como a de Pesquisa)
-    var sumario = document.querySelector(".side-toc[data-spy]");
+    var sumario = document.querySelector(".sumario[data-spy]");
     if (sumario) {
       var linksSumario = sumario.querySelectorAll("a[href*='#']");
       var pares = [];
@@ -288,13 +288,13 @@
       for (var pr = 0; pr < pares.length; pr++) espiao.observe(pares[pr][0]);
     }
 
-    // Sumário lateral como seletor de vistas (Pesquisa): cada item mostra uma
+    // Sumário como seletor de vistas (Pesquisa): cada item mostra uma
     // seção por vez. Uma âncora de dentro de uma vista, vinda do endereço ou de
     // um link da página, abre a vista que a contém.
-    var sumarioVistas = document.querySelector(".side-toc[data-views]");
+    var sumarioVistas = document.querySelector(".sumario[data-views]");
     if (sumarioVistas) {
       var vistasPagina = document.querySelectorAll(".page-view");
-      var abasVista = sumarioVistas.querySelectorAll(".side-toc-link[data-view]");
+      var abasVista = sumarioVistas.querySelectorAll(".sumario-link[data-view]");
       var vistaDe = function (id) {
         var alvo = id ? document.getElementById(id) : null;
         var vista = alvo ? alvo.closest(".page-view") : null;

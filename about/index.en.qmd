@@ -1,5 +1,5 @@
 ---
-title: "About Us"
+title: "Who we are"
 # The gallery lives in _galeria.en.qmd, with the captions of each photo.
 resources:
   - "images/"

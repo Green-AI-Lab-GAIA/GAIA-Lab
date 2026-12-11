@@ -1,5 +1,5 @@
 ---
-title: "Publicações"
+title: "Produção científica"
 # Artigos, teses e notícias: uma pasta por item em articles/, theses/ e news/,
 # cada uma com a página .pt/.en e as imagens que vieram da planilha.
 # A alternância entre vistas, a busca, o filtro de anos, a ordenação e a
@@ -92,13 +92,13 @@ toc: false
 </div>
 <nav class="pub-pagination" aria-label="Paginação" hidden></nav>
 </div>
-<aside class="side-toc" aria-label="Sumário">
-<div class="side-toc-body">
-  <div class="side-toc-title">Sumário</div>
+<aside class="sumario" aria-label="Sumário">
+<div class="sumario-corpo">
+  <div class="sumario-titulo">Sumário</div>
   <ul>
-    <li><a class="side-toc-link active" data-view="artigos" href="#artigos" role="button" tabindex="0">Artigos</a></li>
-    <li><a class="side-toc-link" data-view="teses" href="#teses" role="button" tabindex="0">Teses e dissertações</a></li>
-    <li><a class="side-toc-link" data-view="noticias" href="#noticias" role="button" tabindex="0">Notícias</a></li>
+    <li><a class="sumario-link active" data-view="artigos" href="#artigos" role="button" tabindex="0">Artigos</a></li>
+    <li><a class="sumario-link" data-view="teses" href="#teses" role="button" tabindex="0">Teses e dissertações</a></li>
+    <li><a class="sumario-link" data-view="noticias" href="#noticias" role="button" tabindex="0">Notícias</a></li>
   </ul>
 </div>
 </aside>

@@ -1,5 +1,5 @@
 ---
-title: "Contact"
+title: "Opportunities and collaboration"
 page-layout: full
 toc: false
 ---
@@ -9,9 +9,10 @@ toc: false
 <div class="page-main">
 ```
 
-The GAIA Lab is open to students and researchers interested in artificial
-intelligence applied to remote sensing, climate, forests, agriculture and cities, and
-also to partnerships, collaborations, and exchanging ideas.
+The GAIA Lab is open to partnerships, collaborations, and exchanging ideas, and
+to students and researchers interested in artificial intelligence applied to
+remote sensing, climate, forests, agriculture, cities and natural language
+processing, or in methodological research in machine learning.
 
 If you're on the fence about writing to us, we suggest you fill out the form below! :)
 

@@ -18,7 +18,6 @@ ainda não funciona.</p>
 
 <section id="agricultura" class="rsec">
   <div class="rsec-head reveal">
-    <div class="rsec-num">01</div>
     <div>
       <span class="rsec-kicker">Frente de pesquisa</span>
       <h2>Agricultura</h2>
@@ -108,7 +107,6 @@ ainda não funciona.</p>
 
 <section id="floresta" class="rsec">
   <div class="rsec-head reveal">
-    <div class="rsec-num">02</div>
     <div>
       <span class="rsec-kicker">Frente de pesquisa</span>
       <h2>Floresta</h2>
@@ -370,7 +368,6 @@ ainda não funciona.</p>
 
 <section id="clima" class="rsec">
   <div class="rsec-head reveal">
-    <div class="rsec-num">03</div>
     <div>
       <span class="rsec-kicker">Frente de pesquisa</span>
       <h2>Clima</h2>
@@ -457,13 +454,13 @@ ainda não funciona.</p>
   </div>
 </section>
 </div>
-<aside class="side-toc" data-spy aria-label="Sumário">
-<div class="side-toc-body">
-  <div class="side-toc-title">Sumário</div>
+<aside class="sumario" data-spy aria-label="Sumário">
+<div class="sumario-corpo">
+  <div class="sumario-titulo">Sumário</div>
   <ul>
-    <li><a class="side-toc-link" href="#agricultura">Agricultura</a></li>
-    <li><a class="side-toc-link" href="#floresta">Floresta</a></li>
-    <li><a class="side-toc-link" href="#clima">Clima</a></li>
+    <li><a class="sumario-link" href="#agricultura">Agricultura</a></li>
+    <li><a class="sumario-link" href="#floresta">Floresta</a></li>
+    <li><a class="sumario-link" href="#clima">Clima</a></li>
   </ul>
 </div>
 </aside>

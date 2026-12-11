@@ -1,5 +1,5 @@
 ---
-title: "Meet the Team"
+title: "Meet the team"
 # Cada listagem filtra as páginas .en.qmd dos membros por people_group, em ordem
 # alfabética de nome. Grupo sem ninguém no momento não aparece na página: a seção
 # e o link do sumário saem sozinhos, sem precisar comentar nada aqui.
@@ -114,17 +114,17 @@ toc: false
 
 ```{=html}
 </div>
-<aside class="side-toc" data-spy aria-label="Contents">
-<div class="side-toc-body">
-  <div class="side-toc-title">Contents</div>
+<aside class="sumario" data-spy aria-label="Contents">
+<div class="sumario-corpo">
+  <div class="sumario-titulo">Contents</div>
   <ul>
-    <li><a class="side-toc-link" href="#professor">Professor</a></li>
-    <li><a class="side-toc-link" href="#postdoctoral-researchers">Postdoctoral Researchers</a></li>
-    <li><a class="side-toc-link" href="#phd-students">PhD Students</a></li>
-    <li><a class="side-toc-link" href="#masters">Master's</a></li>
-    <li><a class="side-toc-link" href="#undergraduate">Undergraduate</a></li>
-    <li><a class="side-toc-link" href="#collaborator">Collaborator</a></li>
-    <li><a class="side-toc-link" href="#alumni">Alumni</a></li>
+    <li><a class="sumario-link" href="#professor">Professor</a></li>
+    <li><a class="sumario-link" href="#postdoctoral-researchers">Postdoctoral Researchers</a></li>
+    <li><a class="sumario-link" href="#phd-students">PhD Students</a></li>
+    <li><a class="sumario-link" href="#masters">Master's</a></li>
+    <li><a class="sumario-link" href="#undergraduate">Undergraduate</a></li>
+    <li><a class="sumario-link" href="#collaborator">Collaborator</a></li>
+    <li><a class="sumario-link" href="#alumni">Alumni</a></li>
   </ul>
 </div>
 </aside>

@@ -1,10 +1,10 @@
 <script>
 /* Secao de listagem sem ninguem nao e publicada: o script oculta tanto a secao
-   no corpo da pagina quanto o link e o item li correspondente no sumario lateral,
+   no corpo da pagina quanto o link e o item li correspondente no sumario,
    evitando acumulo de gaps no flexbox. Paginas com abas de filtro ficam de fora. */
 (function () {
   function esconderSecoesVazias() {
-    if (document.querySelector(".side-toc-link[data-view]")) return;
+    if (document.querySelector(".sumario-link[data-view]")) return;
 
     var listagens = document.querySelectorAll("section.level2 > .quarto-listing");
     for (var i = 0; i < listagens.length; i++) {
@@ -17,7 +17,7 @@
 
       var secId = secao.id || "";
       var secIdDecoded = decodeURIComponent(secId);
-      var links = document.querySelectorAll(".side-toc-link");
+      var links = document.querySelectorAll(".sumario-link");
       for (var j = 0; j < links.length; j++) {
         var a = links[j];
         var href = a.getAttribute("href") || "";

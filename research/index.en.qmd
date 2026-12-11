@@ -1,5 +1,5 @@
 ---
-title: "Research"
+title: "Research fronts"
 page-layout: full
 toc: false
 ---
@@ -127,7 +127,6 @@ toc: false
 <section id="agricultura" class="rsec page-view" data-view="agricultura" hidden>
   <span id="agriculture"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">01</div>
     <div>
       <h2>Agriculture</h2>
     </div>
@@ -400,7 +399,6 @@ toc: false
 <section id="floresta" class="rsec page-view" data-view="floresta" hidden>
   <span id="forests"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">02</div>
     <div>
       <h2>Forests</h2>
     </div>
@@ -643,7 +641,6 @@ toc: false
 <section id="clima" class="rsec page-view" data-view="clima" hidden>
   <span id="climate"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">03</div>
     <div>
       <h2>Climate</h2>
     </div>
@@ -786,7 +783,6 @@ toc: false
 <section id="cidades" class="rsec page-view" data-view="cidades" hidden>
   <span id="cities"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">04</div>
     <div>
       <h2>Cities</h2>
     </div>
@@ -812,7 +808,6 @@ toc: false
 <section id="documentos" class="rsec page-view" data-view="documentos" hidden>
   <span id="documents"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">05</div>
     <div>
       <h2>Technical and institutional documents</h2>
     </div>
@@ -849,7 +844,6 @@ toc: false
 <section id="linhas" class="rsec page-view" data-view="linhas" hidden>
   <span id="lines"></span>
   <div class="rsec-head reveal">
-    <div class="rsec-num">06</div>
     <div>
       <h2>Methodological lines in four layers</h2>
     </div>
@@ -1077,17 +1071,17 @@ toc: false
 
 </div>
 
-<aside class="side-toc" data-views aria-label="Contents">
-<div class="side-toc-body">
-  <div class="side-toc-title">Contents</div>
+<aside class="sumario" data-views aria-label="Contents">
+<div class="sumario-corpo">
+  <div class="sumario-titulo">Contents</div>
   <ul>
-    <li><a class="side-toc-link active" data-view="visao-geral" href="#visao-geral" role="button" tabindex="0">Overview</a></li>
-    <li><a class="side-toc-link" data-view="agricultura" href="#agricultura" role="button" tabindex="0">Agriculture</a></li>
-    <li><a class="side-toc-link" data-view="floresta" href="#floresta" role="button" tabindex="0">Forests</a></li>
-    <li><a class="side-toc-link" data-view="clima" href="#clima" role="button" tabindex="0">Climate</a></li>
-    <li><a class="side-toc-link" data-view="cidades" href="#cidades" role="button" tabindex="0">Cities</a></li>
-    <li><a class="side-toc-link" data-view="documentos" href="#documentos" role="button" tabindex="0">Documents</a></li>
-    <li><a class="side-toc-link" data-view="linhas" href="#linhas" role="button" tabindex="0">Research lines</a></li>
+    <li><a class="sumario-link active" data-view="visao-geral" href="#visao-geral" role="button" tabindex="0">Overview</a></li>
+    <li><a class="sumario-link" data-view="agricultura" href="#agricultura" role="button" tabindex="0">Agriculture</a></li>
+    <li><a class="sumario-link" data-view="floresta" href="#floresta" role="button" tabindex="0">Forests</a></li>
+    <li><a class="sumario-link" data-view="clima" href="#clima" role="button" tabindex="0">Climate</a></li>
+    <li><a class="sumario-link" data-view="cidades" href="#cidades" role="button" tabindex="0">Cities</a></li>
+    <li><a class="sumario-link" data-view="documentos" href="#documentos" role="button" tabindex="0">Documents</a></li>
+    <li><a class="sumario-link" data-view="linhas" href="#linhas" role="button" tabindex="0">Research lines</a></li>
   </ul>
 </div>
 </aside>

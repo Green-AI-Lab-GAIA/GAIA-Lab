@@ -1,5 +1,5 @@
 ---
-title: "Contato"
+title: "Oportunidades e colaboração"
 page-layout: full
 toc: false
 ---
@@ -9,9 +9,10 @@ toc: false
 <div class="page-main">
 ```
 
-O GAIA Lab está aberto a estudantes e pesquisadores interessados em
-inteligência artificial aplicada a sensoriamento remoto, clima, florestas, 
-agricultura e cidades, e também a parcerias, colaborações e trocas de ideia.
+O GAIA Lab está aberto a parcerias, colaborações e trocas de ideia, e a
+estudantes e pesquisadores interessados em inteligência artificial aplicada a
+sensoriamento remoto, clima, florestas, agricultura, cidades e processamento de
+linguagem natural, ou em pesquisa metodológica em aprendizado de máquina.
 
 Se você está em dúvida sobre nos escrever, sugerimos que preencha o formulário abaixo! :)
 
