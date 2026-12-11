@@ -957,9 +957,11 @@ body.quarto-dark a.jogral-card:hover .jogral-card-arrow {
 }
 
 @media (max-width: 900px) {
+  /* minmax(0, 1fr): com 1fr puro a trilha cresce até o conteúdo mínimo do
+     cartão mais largo e a página passa a rolar para o lado */
   .jogral-grid,
   .jogral-grid.reverse {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2.2rem;
   }
 
@@ -969,6 +971,28 @@ body.quarto-dark a.jogral-card:hover .jogral-card-arrow {
 
   .jogral-grid.reverse .jogral-visual {
     order: 2;
+  }
+}
+
+/* Em celular o cartão com a pilha de avatares não cabe com a seta e os
+   espaçamentos de desktop */
+@media (max-width: 480px) {
+  .jogral-card {
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .jogral-card-arrow {
+    display: none;
+  }
+
+  .avatar-stack {
+    width: 108px;
+  }
+
+  .avatar-stack-img {
+    width: 36px;
+    height: 36px;
   }
 }
 
@@ -2348,7 +2372,7 @@ body.quarto-dark .mark {
       flex-flow: row wrap;
       align-items: center;
       gap: 1rem;
-      margin: 1.5rem 0 0;
+      margin: 0.75rem 0;
     }
 
     /* a pílula do idioma fica com a altura do botão de tema (--t-h) para os dois

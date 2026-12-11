@@ -87,7 +87,7 @@ toc: false
     <h2 class="section-title">Pesquisa</h2>
     <p class="section-lead">
       A pesquisa do laboratório avança em duas frentes que se alimentam: aplicações a
-      desafios socioambientais e o desenvolvimento das técnicas que as tornam possíveis.
+      desafios socioambientais e o desenvolvimento das técnicas de que elas dependem.
     </p>
 
     <div class="track-head reveal">
